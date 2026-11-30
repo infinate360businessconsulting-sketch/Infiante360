@@ -192,3 +192,4 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 - Banks: src/ts_q_*.py; roles: data/career/roles.json; api/lead.js ALLOWED extended.
 - Sitemaps: sitemap-tests.xml, sitemap-career.xml, sitemap-new.xml, sitemapauto.xml.
 - Open: distractor pass on sets 11-30; verify vs Experience League; LEAD_WEBHOOK_URL unverified; no leads until real submissions.
+- Batch 2 (30 Nov 2026): sets 31-40 in src/ts_q_more1.py; test series now 40 sets / 400 questions; 600 of 1,000 remain.

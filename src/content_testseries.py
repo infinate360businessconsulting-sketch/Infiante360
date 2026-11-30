@@ -5,11 +5,14 @@ import html as _h, json, os, random
 from ts_q_aep import SETS as S1
 from ts_q_ajo import SETS as S2
 from ts_q_data import SETS as S3
+from ts_q_more1 import SETS as S4
 
 e = _h.escape
 EMAIL = "infinate360businessconsulting@gmail.com"
 BASE = "https://infiante360techacademy.com/"
-SETS = S1 + S2 + S3
+SETS = S1 + S2 + S3 + S4
+N = len(SETS)
+NQ = N * 10
 ROLES = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "career", "roles.json"), encoding="utf-8"))
 EL = "https://experienceleague.adobe.com/en/docs"
 
@@ -124,19 +127,19 @@ def _grouped_links():
 HUB = dict(
     path="test-series/index.html", nav="Test series", bands=True,
     title="Adobe MarTech Test Series: Free MCQs and Scenarios",
-    desc="Free Adobe MarTech test series: 30 sets of 10 MCQs and scenario questions on AEP, AJO, CJA, Analytics, data engineering, Agentic AI and interviews.",
-    h1="Adobe MarTech test series: 30 free practice sets",
+    desc=f"Free Adobe MarTech test series: {N} sets of 10 MCQs and scenario questions on AEP, AJO, CJA, Analytics, data engineering, Agentic AI and interviews.",
+    h1=f"Adobe MarTech test series: {N} free practice sets",
     kicker="Test your knowledge", keywords=["aep test series", "adobe experience platform mcq", "martech interview questions", "ajo practice test", "cja mcq", "agentic ai mcq"],
-    answer="This free test series has 30 practice sets of 10 multiple-choice questions each, 300 in total, covering Adobe Experience Platform, Journey Optimizer, Customer Journey Analytics, Adobe Analytics, data engineering, Agentic AI and interview scenarios. Many questions are scenario based. Take a set, see your score, then register free for explanations and a free career mentoring session.",
+    answer=f"This free test series has {N} practice sets of 10 multiple-choice questions each, {NQ} in total, covering Adobe Experience Platform, Journey Optimizer, Customer Journey Analytics, Adobe Analytics, data engineering, Agentic AI and interview scenarios. Many questions are scenario based. Take a set, see your score, then register free for explanations and a free career mentoring session.",
     schema="WebPage", category="Test series", date="2026-11-30",
     sections=[
-        ("All 30 test sets", _grouped_links(), "plain", "Sets"),
+        (f"All {N} test sets", _grouped_links(), "plain", "Sets"),
         ("How the series works", '<ol><li>Pick a set and answer 10 questions. You see right or wrong straight away.</li><li>Finish to see your score.</li><li>Register free to unlock explanations and a study plan.</li><li>Book your free career mentoring session and share your LinkedIn profile and resume link beforehand.</li></ol><p>The questions are original practice material written for learning. They are not a certification and do not reproduce any exam.</p>', "alt", "Process"),
         ("More question sets are on the way", '<p>This page lists the sets that are live today. New sets are added as they are written and reviewed. Join the <a href="../academy/community.html">community</a> to hear when they are published.</p>', "plain", "Roadmap"),
         ("Career tools", '<div class="grid-3"><a class="card link-card" href="../career/assessment.html"><h3>Career assessment</h3><p>Find the Adobe MarTech track that fits you.</p></a><a class="card link-card" href="../career/free-mentoring-session.html"><h3>Free mentoring session</h3><p>One free session per person.</p></a><a class="card link-card" href="../career/job-roles.html"><h3>Job roles directory</h3><p>200 role titles across 20 tracks.</p></a></div>', "alt", "Next step"),
     ],
     faqs=[("Is the test series free?", "Yes. Every set is free to take. Registration unlocks explanations and a free mentoring session."),
-          ("How many questions are there?", "300 questions across 30 sets of 10 today, with more planned."),
+          ("How many questions are there?", f"{NQ} questions across {N} sets of 10 today, with more planned."),
           ("Is this the same as the 3,500-question bank in paid programmes?", "No. This is a separate free practice series.")],
     related=["academy/catalogue.html", "academy/pricing.html", "lp/batches.html"],
 )
