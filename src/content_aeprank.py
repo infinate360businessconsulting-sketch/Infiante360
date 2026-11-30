@@ -448,6 +448,51 @@ ROLE_HUB = dict(
 
 AEPRANK_ALL = [ASK_HUB] + ASK_PAGES + [ROLE_HUB] + ROLE_PAGES
 
+# ------------------------------------------------------------------ question finder (all 185 distinct P1 questions -> published pages)
+def _finder():
+    import csv, os
+    from content_testseries import lead_form
+    path = os.path.join(os.path.dirname(__file__), "..", "data", "seo", "chatgpt_p1_shortlist.csv")
+    rows = list(csv.DictReader(open(path, encoding="utf-8")))
+    hubs = {p["h1"].split(":")[0].strip().lower(): p["path"] for p in ROLE_PAGES}
+    fallback = {"Adobe Experience Platform & RT-CDP": "ask/how-to-implement-adobe-experience-platform.html",
+                "Adobe Journey Orchestration": "ask/how-to-build-your-first-ajo-journey.html",
+                "Adobe Analytics & Experimentation": "ask/how-to-migrate-from-adobe-analytics-to-cja.html",
+                "Customer Data, Privacy & Governance": "ask/how-to-set-up-consent-and-governance-in-aep.html",
+                "Agentic AI, RAG & Automation": "ask/how-to-build-an-ai-agent-with-aep-and-mcp.html",
+                "Snowflake AI Data Cloud": "ask/how-to-bring-snowflake-data-into-aep.html",
+                "MarTech & Enterprise Leadership": "career-roles/head-of-martech-platforms.html"}
+    seen, by = set(), {}
+    for r in rows:
+        q = r["chatgpt_style_question"]
+        if q in seen:
+            continue
+        seen.add(q)
+        tgt = hubs.get(r["role_title"].lower()) or fallback.get(r["track"]) or "career-roles/index.html"
+        by.setdefault(r["track"], []).append((q, tgt))
+    body = ""
+    for track, items in sorted(by.items(), key=lambda kv: -len(kv[1])):
+        lis = "".join(f'<li><a href="../{t}">{e(q)}</a></li>' for q, t in items)
+        body += f"<h3>{e(track)} ({len(items)})</h3><ul class=\"checklist\">{lis}</ul>"
+    form = lead_form("question_finder", "Question finder", "https://infiante360techacademy.com/career/free-mentoring-session.html?from=questions",
+                     "Send me a learning plan", "Free. Tell us your target role and we will send a plan and details of your free mentoring session.")
+    return dict(
+        path="ask/all-questions.html", nav="All questions", robots="noindex,follow",
+        title="Career Question Finder: 185 Questions to Pages",
+        desc="Find the page that answers your Adobe MarTech career question, from AEP and journeys to analytics, governance, Snowflake and Agentic AI.",
+        h1="Find the page that answers your career question", kicker="Question finder",
+        keywords=["adobe martech career questions", "aep career questions"],
+        answer="This finder lists 185 common career questions about Adobe MarTech, data and Agentic AI and sends each one to the closest published guide or role hub. It is a navigation aid, not a ranking or a list of job openings. Register for a free learning plan and one free mentoring session.",
+        schema="WebPage", category="Ask", date=DATE,
+        sections=[("Questions by track", body, "plain", "Questions"), ("Get a learning plan", form, "alt", "Register")],
+        faqs=[("Are these real search queries?", "No. They are example questions generated for planning, and no search volume is claimed.")],
+        related=["ask/index.html", "career-roles/index.html", "career/free-mentoring-session.html"], aep=False)
+
+
+FINDER = _finder()
+AEPRANK_ALL.append(FINDER)
+ASK_HUB["sections"] = list(ASK_HUB["sections"]) + [("Find your question", "<p>Not sure where to start? Use the <a href=\"all-questions.html\">question finder</a> to jump from 185 common career questions to the right page.</p>", "plain", "Finder")]
+
 # Add conversational entry points to existing pages named in the kit's enhancement map (no new claims)
 ENHANCE = {
     "training/index.html": "AEP and Experience Cloud roadmap questions answered",
