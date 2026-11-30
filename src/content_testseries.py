@@ -10,11 +10,12 @@ from ts_q_more2 import SETS as S5
 from ts_q_more3 import SETS as S6
 from ts_q_more4 import SETS as S7
 from ts_q_more5 import SETS as S8
+from ts_q_more6 import SETS as S9
 
 e = _h.escape
 EMAIL = "infinate360businessconsulting@gmail.com"
 BASE = "https://infiante360techacademy.com/"
-SETS = S1 + S2 + S3 + S4 + S5 + S6 + S7 + S8
+SETS = S1 + S2 + S3 + S4 + S5 + S6 + S7 + S8 + S9
 N = len(SETS)
 NQ = N * 10
 ROLES = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "career", "roles.json"), encoding="utf-8"))
