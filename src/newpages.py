@@ -13,6 +13,6 @@ NEW_PATHS = [
     "services/adobe-analytics.html", "stacks/crm-marketing-automation.html", "adobe-experience-platform/datasets.html",
     "solutions/customer-360.html", "academy/community.html",
     # test series and career tools, 30 Nov 2026
-    "test-series/index.html", "career/assessment.html", "career/free-mentoring-session.html", "career/job-roles.html",
+    "test-series/index.html", "test-series/exams.html", "career/assessment.html", "career/free-mentoring-session.html", "career/job-roles.html",
     "ask/index.html", "career-roles/index.html",
 ]
