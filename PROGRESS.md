@@ -197,3 +197,4 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 - AEP conversational layer (30 Nov 2026): src/content_aeprank.py (19 /ask/ pages, 20 /career-roles/ hubs, 8 existing pages enhanced); aep.xml sitemap; kit data in data/seo/; docs/seo/chatgpt-keyword-kit.md. Unmeasured; no ranking claims.
 - Batch 4 (30 Nov 2026): role hubs 21-40 (src/content_aeprank2.py, now 40 hubs) and test sets 51-60 (src/ts_q_more3.py, now 60 sets / 600 questions; 400 remain). Finder maps only the first 20 hubs.
 - Batch 5 (30 Nov 2026): role hubs 41-60 (content_aeprank3.py, 60 hubs) and sets 61-70 (ts_q_more4.py; 70 sets / 700 questions; 300 remain). Finder remapped to all 60 hubs.
+- Batch 6 (30 Nov 2026): sets 71-80 in src/ts_q_more5.py; 80 sets / 800 questions; 200 remain.
