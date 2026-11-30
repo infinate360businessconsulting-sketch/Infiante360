@@ -73,7 +73,6 @@ LEGAL_NAME = "Infiante360 Business Consulting & Tech Academy"
 LEGAL_NAME_HTML = "Infiante360 Business Consulting &amp; Tech Academy"
 BRAND_FULL = "Infiante360 Business Consulting &amp; Tech Academy"
 PHONE_ALT_E164 = "+919490164044"  # structured data only; not displayed on pages
-EMAIL = "infinate360businessconsulting@gmail.com"
 PHONE_E164 = "+918296893895"
 PHONE_DISPLAY = "+91 82968 93895"
 WHATSAPP = "https://wa.me/918296893895"
@@ -81,7 +80,6 @@ LINKEDIN_PERSON = "https://linkedin.com/in/pavanbabu1"
 LINKEDIN_COMPANY = "https://www.linkedin.com/company/30928383"
 YOUTUBE = "https://www.youtube.com/@Infiante360TechAcademy"
 PORTFOLIO = "https://www.martechconsultant.tech/Pavan.html"
-FORM_ACTION = f"https://formsubmit.co/{EMAIL}"
 
 def _load(name):
     with open(os.path.join(ROOT, "content", name), encoding="utf-8") as fh:
@@ -89,6 +87,8 @@ def _load(name):
 
 
 SETTINGS = _load("settings.json")
+EMAIL = os.environ.get("SITE_CONTACT_EMAIL") or SETTINGS.get("contact_email", "")  # contact address lives in content/settings.json, not in this script
+FORM_ACTION = f"https://formsubmit.co/{EMAIL}"
 GA4_ID = os.environ.get("GA4_ID") or SETTINGS.get("ga4_id", "")
 GTM_ID = os.environ.get("GTM_ID") or SETTINGS.get("gtm_id", "")
 if GA4_ID and not re.fullmatch(r"G-[A-Z0-9]{4,12}", GA4_ID):
@@ -672,6 +672,7 @@ _gsv_raw = _load("settings.json").get("google_site_verification", "")
 # one token or a list of tokens (Google accepts several verification tags side by side)
 GSV_LIST = [t for t in (re.sub(r"[^A-Za-z0-9_-]", "", str(x)) for x in (_gsv_raw if isinstance(_gsv_raw, list) else [_gsv_raw])) if t]
 GSV = "".join(f'<meta name="google-site-verification" content="{t}">' for t in GSV_LIST)
+GSV += '<meta name="msvalidate.01" content="850C494F48C51468FF80022668DF322A">'  # Bing Webmaster Tools verification (owner-supplied)
 
 
 def analytics_head():
@@ -1234,7 +1235,7 @@ def main():
     if os.path.isdir(os.path.join(ROOT, "zohoverify")):
         shutil.copytree(os.path.join(ROOT, "zohoverify"), os.path.join(OUT, "zohoverify"), dirs_exist_ok=True)
     import glob as _glob  # IndexNow verification key: public token served at the site root (Vercel serves build output only)
-    for _k in _glob.glob(os.path.join(ROOT, "indexnow", "*.txt")):
+    for _k in _glob.glob(os.path.join(ROOT, "indexnow", "*.txt")) + _glob.glob(os.path.join(ROOT, "indexnow", "BingSiteAuth.xml")):  # Bing verification file served at the root
         shutil.copy(_k, os.path.join(OUT, os.path.basename(_k)))
     write("admin/dashboard.html", dashboard_html())
     llms = [f"# {BRAND}", "", "> Adobe MarTech consulting, corporate training and a Tech Academy career accelerator focused on Adobe Experience Platform (AEP), Real-Time CDP, Adobe Journey Optimizer, Customer Journey Analytics, Web SDK, data engineering and Agentic AI.", "",
