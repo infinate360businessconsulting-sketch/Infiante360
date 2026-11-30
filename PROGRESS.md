@@ -194,3 +194,4 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 - Open: distractor pass on sets 11-30; verify vs Experience League; LEAD_WEBHOOK_URL unverified; no leads until real submissions.
 - Batch 2 (30 Nov 2026): sets 31-40 in src/ts_q_more1.py; test series now 40 sets / 400 questions; 600 of 1,000 remain.
 - Batch 3 (30 Nov 2026): sets 41-50 in src/ts_q_more2.py; test series now 50 sets / 500 questions; 500 of 1,000 remain.
+- AEP conversational layer (30 Nov 2026): src/content_aeprank.py (19 /ask/ pages, 20 /career-roles/ hubs, 8 existing pages enhanced); aep.xml sitemap; kit data in data/seo/; docs/seo/chatgpt-keyword-kit.md. Unmeasured; no ranking claims.
