@@ -2,7 +2,8 @@
 // this function forwards it to LEAD_WEBHOOK_URL (n8n / Make / Zapier / CRM) kept in Vercel env vars.
 // Optional: LEAD_WEBHOOK_SECRET is sent as the X-Webhook-Secret header so the receiver can verify the source.
 const ALLOWED = ["first_name", "last_name", "name", "email", "phone", "company", "job_title", "country", "interest", "program", "tool",
-  "preferred_contact", "message", "source_page", "form_type", "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "referrer"];
+  "preferred_contact", "message", "source_page", "form_type", "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "referrer",
+  "whatsapp", "current_role", "linkedin", "resume_link", "target_role", "target_company", "years_experience", "preferred_time", "score", "test_set", "assessment_result"];
 const hits = new Map();
 
 module.exports = async (req, res) => {

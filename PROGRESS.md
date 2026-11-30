@@ -186,3 +186,9 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 ## Snowflake page + sitemapauto.xml (30 Nov 2026)
 - New original page services/snowflake-data-modernization.html (no partner claims, no performance figures; competitor page not copied).
 - build.py now writes /sitemapauto.xml: all indexable pages, deduped, regenerated every build; listed in sitemap-index.xml. sitemap.xml and sitemap-new.xml unchanged.
+
+## Test series, career assessment, free mentoring, job roles (30 Nov 2026)
+- src/content_testseries.py: hub + 30 sets x 10 MCQs (300 of 1,000 requested; 700 remain), career assessment, free mentoring, roles directory (200 roles, 20 tracks).
+- Banks: src/ts_q_*.py; roles: data/career/roles.json; api/lead.js ALLOWED extended.
+- Sitemaps: sitemap-tests.xml, sitemap-career.xml, sitemap-new.xml, sitemapauto.xml.
+- Open: distractor pass on sets 11-30; verify vs Experience League; LEAD_WEBHOOK_URL unverified; no leads until real submissions.

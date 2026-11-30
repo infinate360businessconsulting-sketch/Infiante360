@@ -1,0 +1,1306 @@
+{
+ "roles": [
+  {
+   "id": "R0413",
+   "title": "Associate Director, Customer Experience Technology",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Senior"
+  },
+  {
+   "id": "R0408",
+   "title": "Associate Director, Data and AI Transformation",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Senior"
+  },
+  {
+   "id": "R0418",
+   "title": "Associate Director, Digital Transformation",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Senior"
+  },
+  {
+   "id": "R0423",
+   "title": "Associate Director, MarTech Consulting Practice",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Senior"
+  },
+  {
+   "id": "R0403",
+   "title": "Associate Director, MarTech Platforms",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Senior"
+  },
+  {
+   "id": "R0414",
+   "title": "Director, Customer Experience Technology",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Lead"
+  },
+  {
+   "id": "R0409",
+   "title": "Director, Data and AI Transformation",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Lead"
+  },
+  {
+   "id": "R0419",
+   "title": "Director, Digital Transformation",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Lead"
+  },
+  {
+   "id": "R0424",
+   "title": "Director, MarTech Consulting Practice",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Lead"
+  },
+  {
+   "id": "R0404",
+   "title": "Director, MarTech Platforms",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Lead"
+  },
+  {
+   "id": "R0415",
+   "title": "Head of Customer Experience Technology",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Executive"
+  },
+  {
+   "id": "R0410",
+   "title": "Head of Data and AI Transformation",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Executive"
+  },
+  {
+   "id": "R0420",
+   "title": "Head of Digital Transformation",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Executive"
+  },
+  {
+   "id": "R0425",
+   "title": "Head of MarTech Consulting Practice",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Executive"
+  },
+  {
+   "id": "R0405",
+   "title": "Head of MarTech Platforms",
+   "track": "MarTech & Enterprise Leadership",
+   "level": "Executive"
+  },
+  {
+   "id": "R0154",
+   "title": "Lead AI Agent Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0169",
+   "title": "Lead AI Evaluation and Quality Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0174",
+   "title": "Lead AI Governance Specialist",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0054",
+   "title": "Lead Adobe Analytics Implementation Consultant",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0044",
+   "title": "Lead Adobe Campaign Consultant",
+   "track": "Adobe Journey Orchestration",
+   "level": "Lead"
+  },
+  {
+   "id": "R0019",
+   "title": "Lead Adobe Data Collection Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Lead"
+  },
+  {
+   "id": "R0024",
+   "title": "Lead Adobe Destinations Integration Architect",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Lead"
+  },
+  {
+   "id": "R0004",
+   "title": "Lead Adobe Experience Platform Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Lead"
+  },
+  {
+   "id": "R0029",
+   "title": "Lead Adobe Journey Optimizer Engineer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Lead"
+  },
+  {
+   "id": "R0069",
+   "title": "Lead Adobe Target Experimentation Specialist",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0064",
+   "title": "Lead Cross-Channel Attribution Analyst",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0059",
+   "title": "Lead Customer Journey Analytics Engineer",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0074",
+   "title": "Lead Digital Analytics Engineer",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0164",
+   "title": "Lead Enterprise AI Orchestration Architect",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0049",
+   "title": "Lead Journey Operations Architect",
+   "track": "Adobe Journey Orchestration",
+   "level": "Lead"
+  },
+  {
+   "id": "R0039",
+   "title": "Lead Offer Decisioning Specialist",
+   "track": "Adobe Journey Orchestration",
+   "level": "Lead"
+  },
+  {
+   "id": "R0034",
+   "title": "Lead Omnichannel Journey Designer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Lead"
+  },
+  {
+   "id": "R0159",
+   "title": "Lead RAG Solutions Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Lead"
+  },
+  {
+   "id": "R0009",
+   "title": "Lead Real-Time CDP Audience Specialist",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Lead"
+  },
+  {
+   "id": "R0014",
+   "title": "Lead XDM and Identity Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Lead"
+  },
+  {
+   "id": "R0155",
+   "title": "Principal AI Agent Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0170",
+   "title": "Principal AI Evaluation and Quality Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0175",
+   "title": "Principal AI Governance Specialist",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0055",
+   "title": "Principal Adobe Analytics Implementation Consultant",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0045",
+   "title": "Principal Adobe Campaign Consultant",
+   "track": "Adobe Journey Orchestration",
+   "level": "Executive"
+  },
+  {
+   "id": "R0020",
+   "title": "Principal Adobe Data Collection Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Executive"
+  },
+  {
+   "id": "R0025",
+   "title": "Principal Adobe Destinations Integration Architect",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Executive"
+  },
+  {
+   "id": "R0005",
+   "title": "Principal Adobe Experience Platform Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Executive"
+  },
+  {
+   "id": "R0030",
+   "title": "Principal Adobe Journey Optimizer Engineer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Executive"
+  },
+  {
+   "id": "R0070",
+   "title": "Principal Adobe Target Experimentation Specialist",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0065",
+   "title": "Principal Cross-Channel Attribution Analyst",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0060",
+   "title": "Principal Customer Journey Analytics Engineer",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0075",
+   "title": "Principal Digital Analytics Engineer",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0165",
+   "title": "Principal Enterprise AI Orchestration Architect",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0050",
+   "title": "Principal Journey Operations Architect",
+   "track": "Adobe Journey Orchestration",
+   "level": "Executive"
+  },
+  {
+   "id": "R0040",
+   "title": "Principal Offer Decisioning Specialist",
+   "track": "Adobe Journey Orchestration",
+   "level": "Executive"
+  },
+  {
+   "id": "R0035",
+   "title": "Principal Omnichannel Journey Designer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Executive"
+  },
+  {
+   "id": "R0160",
+   "title": "Principal RAG Solutions Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Executive"
+  },
+  {
+   "id": "R0010",
+   "title": "Principal Real-Time CDP Audience Specialist",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Executive"
+  },
+  {
+   "id": "R0015",
+   "title": "Principal XDM and Identity Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Executive"
+  },
+  {
+   "id": "R0153",
+   "title": "Senior AI Agent Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0168",
+   "title": "Senior AI Evaluation and Quality Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0173",
+   "title": "Senior AI Governance Specialist",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0053",
+   "title": "Senior Adobe Analytics Implementation Consultant",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0043",
+   "title": "Senior Adobe Campaign Consultant",
+   "track": "Adobe Journey Orchestration",
+   "level": "Senior"
+  },
+  {
+   "id": "R0018",
+   "title": "Senior Adobe Data Collection Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Senior"
+  },
+  {
+   "id": "R0023",
+   "title": "Senior Adobe Destinations Integration Architect",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Senior"
+  },
+  {
+   "id": "R0003",
+   "title": "Senior Adobe Experience Platform Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Senior"
+  },
+  {
+   "id": "R0028",
+   "title": "Senior Adobe Journey Optimizer Engineer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Senior"
+  },
+  {
+   "id": "R0068",
+   "title": "Senior Adobe Target Experimentation Specialist",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0063",
+   "title": "Senior Cross-Channel Attribution Analyst",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0058",
+   "title": "Senior Customer Journey Analytics Engineer",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0073",
+   "title": "Senior Digital Analytics Engineer",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0163",
+   "title": "Senior Enterprise AI Orchestration Architect",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0048",
+   "title": "Senior Journey Operations Architect",
+   "track": "Adobe Journey Orchestration",
+   "level": "Senior"
+  },
+  {
+   "id": "R0038",
+   "title": "Senior Offer Decisioning Specialist",
+   "track": "Adobe Journey Orchestration",
+   "level": "Senior"
+  },
+  {
+   "id": "R0033",
+   "title": "Senior Omnichannel Journey Designer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Senior"
+  },
+  {
+   "id": "R0158",
+   "title": "Senior RAG Solutions Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Senior"
+  },
+  {
+   "id": "R0008",
+   "title": "Senior Real-Time CDP Audience Specialist",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Senior"
+  },
+  {
+   "id": "R0013",
+   "title": "Senior XDM and Identity Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Senior"
+  },
+  {
+   "id": "R0289",
+   "title": "Lead API Platform Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Lead"
+  },
+  {
+   "id": "R0229",
+   "title": "Lead AWS Data Platform Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Lead"
+  },
+  {
+   "id": "R0489",
+   "title": "Lead Adobe Commerce Integration Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Lead"
+  },
+  {
+   "id": "R0499",
+   "title": "Lead Adobe Experience Cloud Architect",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Lead"
+  },
+  {
+   "id": "R0479",
+   "title": "Lead Adobe Experience Manager Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Lead"
+  },
+  {
+   "id": "R0494",
+   "title": "Lead Adobe Marketo Integration Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Lead"
+  },
+  {
+   "id": "R0484",
+   "title": "Lead Adobe Workfront Consultant",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Lead"
+  },
+  {
+   "id": "R0234",
+   "title": "Lead Azure Cloud Data Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Lead"
+  },
+  {
+   "id": "R0109",
+   "title": "Lead Braze Engagement Engineer",
+   "track": "CRM & Engagement Platforms",
+   "level": "Lead"
+  },
+  {
+   "id": "R0244",
+   "title": "Lead Cloud Solutions Architect",
+   "track": "Cloud & DevOps",
+   "level": "Lead"
+  },
+  {
+   "id": "R0384",
+   "title": "Lead Digital Transformation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Lead"
+  },
+  {
+   "id": "R0394",
+   "title": "Lead Enterprise Implementation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Lead"
+  },
+  {
+   "id": "R0294",
+   "title": "Lead Enterprise Security Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Lead"
+  },
+  {
+   "id": "R0279",
+   "title": "Lead Enterprise Solutions Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Lead"
+  },
+  {
+   "id": "R0399",
+   "title": "Lead Global Delivery Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Lead"
+  },
+  {
+   "id": "R0239",
+   "title": "Lead Google Cloud Data Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Lead"
+  },
+  {
+   "id": "R0089",
+   "title": "Lead Growth Marketing Analyst",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Lead"
+  },
+  {
+   "id": "R0124",
+   "title": "Lead HubSpot Marketing Operations Specialist",
+   "track": "CRM & Engagement Platforms",
+   "level": "Lead"
+  },
+  {
+   "id": "R0284",
+   "title": "Lead Integration Solutions Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Lead"
+  },
+  {
+   "id": "R0084",
+   "title": "Lead Lifecycle Marketing Specialist",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Lead"
+  },
+  {
+   "id": "R0079",
+   "title": "Lead MarTech Platform Engineer",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Lead"
+  },
+  {
+   "id": "R0379",
+   "title": "Lead MarTech Transformation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Lead"
+  },
+  {
+   "id": "R0094",
+   "title": "Lead Marketing Operations Engineer",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Lead"
+  },
+  {
+   "id": "R0119",
+   "title": "Lead Marketo Engage Consultant",
+   "track": "CRM & Engagement Platforms",
+   "level": "Lead"
+  },
+  {
+   "id": "R0249",
+   "title": "Lead Platform DevOps Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Lead"
+  },
+  {
+   "id": "R0099",
+   "title": "Lead Revenue Operations Analyst",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Lead"
+  },
+  {
+   "id": "R0114",
+   "title": "Lead Salesforce CRM Data Specialist",
+   "track": "CRM & Engagement Platforms",
+   "level": "Lead"
+  },
+  {
+   "id": "R0104",
+   "title": "Lead Salesforce Marketing Cloud Developer",
+   "track": "CRM & Engagement Platforms",
+   "level": "Lead"
+  },
+  {
+   "id": "R0214",
+   "title": "Lead Snowflake Cortex AI Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Lead"
+  },
+  {
+   "id": "R0204",
+   "title": "Lead Snowflake Data Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Lead"
+  },
+  {
+   "id": "R0224",
+   "title": "Lead Snowflake FinOps Analyst",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Lead"
+  },
+  {
+   "id": "R0219",
+   "title": "Lead Snowflake Governance Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Lead"
+  },
+  {
+   "id": "R0209",
+   "title": "Lead Snowflake Solutions Architect",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Lead"
+  },
+  {
+   "id": "R0389",
+   "title": "Lead Technology Programme Manager",
+   "track": "Consulting & Programme Delivery",
+   "level": "Lead"
+  },
+  {
+   "id": "R0299",
+   "title": "Lead Technology Strategy Consultant",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Lead"
+  },
+  {
+   "id": "R0290",
+   "title": "Principal API Platform Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Executive"
+  },
+  {
+   "id": "R0230",
+   "title": "Principal AWS Data Platform Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Executive"
+  },
+  {
+   "id": "R0490",
+   "title": "Principal Adobe Commerce Integration Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Executive"
+  },
+  {
+   "id": "R0500",
+   "title": "Principal Adobe Experience Cloud Architect",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Executive"
+  },
+  {
+   "id": "R0480",
+   "title": "Principal Adobe Experience Manager Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Executive"
+  },
+  {
+   "id": "R0495",
+   "title": "Principal Adobe Marketo Integration Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Executive"
+  },
+  {
+   "id": "R0485",
+   "title": "Principal Adobe Workfront Consultant",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Executive"
+  },
+  {
+   "id": "R0235",
+   "title": "Principal Azure Cloud Data Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Executive"
+  },
+  {
+   "id": "R0110",
+   "title": "Principal Braze Engagement Engineer",
+   "track": "CRM & Engagement Platforms",
+   "level": "Executive"
+  },
+  {
+   "id": "R0245",
+   "title": "Principal Cloud Solutions Architect",
+   "track": "Cloud & DevOps",
+   "level": "Executive"
+  },
+  {
+   "id": "R0385",
+   "title": "Principal Digital Transformation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Executive"
+  },
+  {
+   "id": "R0395",
+   "title": "Principal Enterprise Implementation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Executive"
+  },
+  {
+   "id": "R0295",
+   "title": "Principal Enterprise Security Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Executive"
+  },
+  {
+   "id": "R0280",
+   "title": "Principal Enterprise Solutions Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Executive"
+  },
+  {
+   "id": "R0400",
+   "title": "Principal Global Delivery Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Executive"
+  },
+  {
+   "id": "R0240",
+   "title": "Principal Google Cloud Data Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Executive"
+  },
+  {
+   "id": "R0090",
+   "title": "Principal Growth Marketing Analyst",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Executive"
+  },
+  {
+   "id": "R0125",
+   "title": "Principal HubSpot Marketing Operations Specialist",
+   "track": "CRM & Engagement Platforms",
+   "level": "Executive"
+  },
+  {
+   "id": "R0285",
+   "title": "Principal Integration Solutions Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Executive"
+  },
+  {
+   "id": "R0085",
+   "title": "Principal Lifecycle Marketing Specialist",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Executive"
+  },
+  {
+   "id": "R0080",
+   "title": "Principal MarTech Platform Engineer",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Executive"
+  },
+  {
+   "id": "R0380",
+   "title": "Principal MarTech Transformation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Executive"
+  },
+  {
+   "id": "R0095",
+   "title": "Principal Marketing Operations Engineer",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Executive"
+  },
+  {
+   "id": "R0120",
+   "title": "Principal Marketo Engage Consultant",
+   "track": "CRM & Engagement Platforms",
+   "level": "Executive"
+  },
+  {
+   "id": "R0250",
+   "title": "Principal Platform DevOps Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Executive"
+  },
+  {
+   "id": "R0100",
+   "title": "Principal Revenue Operations Analyst",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Executive"
+  },
+  {
+   "id": "R0115",
+   "title": "Principal Salesforce CRM Data Specialist",
+   "track": "CRM & Engagement Platforms",
+   "level": "Executive"
+  },
+  {
+   "id": "R0105",
+   "title": "Principal Salesforce Marketing Cloud Developer",
+   "track": "CRM & Engagement Platforms",
+   "level": "Executive"
+  },
+  {
+   "id": "R0215",
+   "title": "Principal Snowflake Cortex AI Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Executive"
+  },
+  {
+   "id": "R0205",
+   "title": "Principal Snowflake Data Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Executive"
+  },
+  {
+   "id": "R0225",
+   "title": "Principal Snowflake FinOps Analyst",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Executive"
+  },
+  {
+   "id": "R0220",
+   "title": "Principal Snowflake Governance Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Executive"
+  },
+  {
+   "id": "R0210",
+   "title": "Principal Snowflake Solutions Architect",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Executive"
+  },
+  {
+   "id": "R0390",
+   "title": "Principal Technology Programme Manager",
+   "track": "Consulting & Programme Delivery",
+   "level": "Executive"
+  },
+  {
+   "id": "R0300",
+   "title": "Principal Technology Strategy Consultant",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Executive"
+  },
+  {
+   "id": "R0288",
+   "title": "Senior API Platform Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Senior"
+  },
+  {
+   "id": "R0228",
+   "title": "Senior AWS Data Platform Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Senior"
+  },
+  {
+   "id": "R0488",
+   "title": "Senior Adobe Commerce Integration Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Senior"
+  },
+  {
+   "id": "R0498",
+   "title": "Senior Adobe Experience Cloud Architect",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Senior"
+  },
+  {
+   "id": "R0478",
+   "title": "Senior Adobe Experience Manager Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Senior"
+  },
+  {
+   "id": "R0493",
+   "title": "Senior Adobe Marketo Integration Engineer",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Senior"
+  },
+  {
+   "id": "R0483",
+   "title": "Senior Adobe Workfront Consultant",
+   "track": "Adobe Experience Cloud Applications",
+   "level": "Senior"
+  },
+  {
+   "id": "R0233",
+   "title": "Senior Azure Cloud Data Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Senior"
+  },
+  {
+   "id": "R0108",
+   "title": "Senior Braze Engagement Engineer",
+   "track": "CRM & Engagement Platforms",
+   "level": "Senior"
+  },
+  {
+   "id": "R0243",
+   "title": "Senior Cloud Solutions Architect",
+   "track": "Cloud & DevOps",
+   "level": "Senior"
+  },
+  {
+   "id": "R0383",
+   "title": "Senior Digital Transformation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Senior"
+  },
+  {
+   "id": "R0393",
+   "title": "Senior Enterprise Implementation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Senior"
+  },
+  {
+   "id": "R0293",
+   "title": "Senior Enterprise Security Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Senior"
+  },
+  {
+   "id": "R0278",
+   "title": "Senior Enterprise Solutions Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Senior"
+  },
+  {
+   "id": "R0398",
+   "title": "Senior Global Delivery Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Senior"
+  },
+  {
+   "id": "R0238",
+   "title": "Senior Google Cloud Data Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Senior"
+  },
+  {
+   "id": "R0088",
+   "title": "Senior Growth Marketing Analyst",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Senior"
+  },
+  {
+   "id": "R0123",
+   "title": "Senior HubSpot Marketing Operations Specialist",
+   "track": "CRM & Engagement Platforms",
+   "level": "Senior"
+  },
+  {
+   "id": "R0283",
+   "title": "Senior Integration Solutions Architect",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Senior"
+  },
+  {
+   "id": "R0083",
+   "title": "Senior Lifecycle Marketing Specialist",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Senior"
+  },
+  {
+   "id": "R0078",
+   "title": "Senior MarTech Platform Engineer",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Senior"
+  },
+  {
+   "id": "R0378",
+   "title": "Senior MarTech Transformation Consultant",
+   "track": "Consulting & Programme Delivery",
+   "level": "Senior"
+  },
+  {
+   "id": "R0093",
+   "title": "Senior Marketing Operations Engineer",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Senior"
+  },
+  {
+   "id": "R0118",
+   "title": "Senior Marketo Engage Consultant",
+   "track": "CRM & Engagement Platforms",
+   "level": "Senior"
+  },
+  {
+   "id": "R0248",
+   "title": "Senior Platform DevOps Engineer",
+   "track": "Cloud & DevOps",
+   "level": "Senior"
+  },
+  {
+   "id": "R0098",
+   "title": "Senior Revenue Operations Analyst",
+   "track": "MarTech Operations & Lifecycle",
+   "level": "Senior"
+  },
+  {
+   "id": "R0113",
+   "title": "Senior Salesforce CRM Data Specialist",
+   "track": "CRM & Engagement Platforms",
+   "level": "Senior"
+  },
+  {
+   "id": "R0103",
+   "title": "Senior Salesforce Marketing Cloud Developer",
+   "track": "CRM & Engagement Platforms",
+   "level": "Senior"
+  },
+  {
+   "id": "R0213",
+   "title": "Senior Snowflake Cortex AI Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Senior"
+  },
+  {
+   "id": "R0203",
+   "title": "Senior Snowflake Data Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Senior"
+  },
+  {
+   "id": "R0223",
+   "title": "Senior Snowflake FinOps Analyst",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Senior"
+  },
+  {
+   "id": "R0218",
+   "title": "Senior Snowflake Governance Engineer",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Senior"
+  },
+  {
+   "id": "R0208",
+   "title": "Senior Snowflake Solutions Architect",
+   "track": "Snowflake AI Data Cloud",
+   "level": "Senior"
+  },
+  {
+   "id": "R0388",
+   "title": "Senior Technology Programme Manager",
+   "track": "Consulting & Programme Delivery",
+   "level": "Senior"
+  },
+  {
+   "id": "R0298",
+   "title": "Senior Technology Strategy Consultant",
+   "track": "Enterprise & Integration Architecture",
+   "level": "Senior"
+  },
+  {
+   "id": "R0152",
+   "title": "AI Agent Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0167",
+   "title": "AI Evaluation and Quality Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0172",
+   "title": "AI Governance Specialist",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0052",
+   "title": "Adobe Analytics Implementation Consultant",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0042",
+   "title": "Adobe Campaign Consultant",
+   "track": "Adobe Journey Orchestration",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0017",
+   "title": "Adobe Data Collection Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0022",
+   "title": "Adobe Destinations Integration Architect",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0002",
+   "title": "Adobe Experience Platform Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0027",
+   "title": "Adobe Journey Optimizer Engineer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0067",
+   "title": "Adobe Target Experimentation Specialist",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Practitioner"
+  },
+  {
+   "id": "R0151",
+   "title": "Associate AI Agent Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0166",
+   "title": "Associate AI Evaluation and Quality Engineer",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0171",
+   "title": "Associate AI Governance Specialist",
+   "track": "Agentic AI, RAG & Automation",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0051",
+   "title": "Associate Adobe Analytics Implementation Consultant",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0041",
+   "title": "Associate Adobe Campaign Consultant",
+   "track": "Adobe Journey Orchestration",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0016",
+   "title": "Associate Adobe Data Collection Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0021",
+   "title": "Associate Adobe Destinations Integration Architect",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0001",
+   "title": "Associate Adobe Experience Platform Engineer",
+   "track": "Adobe Experience Platform & RT-CDP",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0026",
+   "title": "Associate Adobe Journey Optimizer Engineer",
+   "track": "Adobe Journey Orchestration",
+   "level": "Foundation"
+  },
+  {
+   "id": "R0066",
+   "title": "Associate Adobe Target Experimentation Specialist",
+   "track": "Adobe Analytics & Experimentation",
+   "level": "Foundation"
+  }
+ ],
+ "tracks": [
+  {
+   "track": "Adobe Experience Platform & RT-CDP",
+   "segment": "Adobe & MarTech",
+   "programme": "AEP & Experience Cloud Mastery"
+  },
+  {
+   "track": "Adobe Journey Orchestration",
+   "segment": "Adobe & MarTech",
+   "programme": "RT-CDP & Journey Engineering"
+  },
+  {
+   "track": "Adobe Analytics & Experimentation",
+   "segment": "Adobe & MarTech",
+   "programme": "CJA & Adobe Analytics Practicum"
+  },
+  {
+   "track": "MarTech Operations & Lifecycle",
+   "segment": "MarTech & Growth",
+   "programme": "MarTech Career Accelerator"
+  },
+  {
+   "track": "CRM & Engagement Platforms",
+   "segment": "MarTech & Growth",
+   "programme": "Enterprise Engagement Platforms Lab"
+  },
+  {
+   "track": "Customer Data, Privacy & Governance",
+   "segment": "Data & Privacy",
+   "programme": "Customer 360 Engineer"
+  },
+  {
+   "track": "Agentic AI, RAG & Automation",
+   "segment": "AI & Agentic",
+   "programme": "Agentic AI + Adobe Experience Platform"
+  },
+  {
+   "track": "Data Engineering & Integration",
+   "segment": "Data Engineering",
+   "programme": "Data Engineering & Integration Accelerator"
+  },
+  {
+   "track": "Snowflake AI Data Cloud",
+   "segment": "Snowflake & Cloud Data",
+   "programme": "Snowflake Data Engineering & AI Lab"
+  },
+  {
+   "track": "Cloud & DevOps",
+   "segment": "Snowflake & Cloud Data",
+   "programme": "Enterprise Cloud & Platform Engineering"
+  },
+  {
+   "track": "Data Science & Marketing Analytics",
+   "segment": "Data & Analytics",
+   "programme": "Analytics, AI & Customer Intelligence"
+  },
+  {
+   "track": "Enterprise & Integration Architecture",
+   "segment": "Architecture & Consulting",
+   "programme": "Advanced Digital Architect & CDP Master"
+  },
+  {
+   "track": "Cybersecurity & Identity",
+   "segment": "Security & Trust",
+   "programme": "Cybersecurity & Enterprise Trust Track"
+  },
+  {
+   "track": "Software Engineering & QA",
+   "segment": "Software Engineering",
+   "programme": "Enterprise Engineering & QA Lab"
+  },
+  {
+   "track": "Product, Digital Experience & Growth",
+   "segment": "Product & Transformation",
+   "programme": "Product & Digital Transformation Studio"
+  },
+  {
+   "track": "Consulting & Programme Delivery",
+   "segment": "Architecture & Consulting",
+   "programme": "MarTech Consulting & Delivery Accelerator"
+  },
+  {
+   "track": "MarTech & Enterprise Leadership",
+   "segment": "Leadership & CXO",
+   "programme": "CXO Hive Executive Mentoring"
+  },
+  {
+   "track": "Technical Education & Mentoring",
+   "segment": "Training & Career",
+   "programme": "Infinite360 Corporate & Career Mentoring"
+  },
+  {
+   "track": "Specialised Enterprise Platforms",
+   "segment": "Enterprise Applications",
+   "programme": "Enterprise Applications Specialisation"
+  },
+  {
+   "track": "Adobe Experience Cloud Applications",
+   "segment": "Adobe & MarTech",
+   "programme": "Adobe Experience Cloud Enterprise Enablement"
+  }
+ ]
+}

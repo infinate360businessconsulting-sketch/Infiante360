@@ -60,6 +60,7 @@ from content_meetup import MEETUP_ALL  # noqa: E402
 from content_practices import PRACTICES_ALL  # noqa: E402
 from content_pricing import PRICING_ALL  # noqa: E402
 from content_brochure_pages import BROCHURE_ALL  # noqa: E402
+from content_testseries import TESTSERIES_ALL  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, "_site")
@@ -96,7 +97,7 @@ if GTM_ID and not re.fullmatch(r"GTM-[A-Z0-9]{4,10}", GTM_ID):
     sys.exit(f"Invalid GTM container ID: {GTM_ID!r}")
 TESTIMONIALS = [t for t in _load("testimonials.json").get("items", []) if t.get("verified") and t.get("consent")]
 
-PAGES = [HOME] + SERVICES + AEP_PAGES + CORE[1:] + MORE + CORP + ACADEMY + EVENTS + CASE_PAGES + KB_PAGES + GROWTH_PAGES + TOPIC_INDEX + INSIGHTS_PAGES + PAGES_CXO + PAGES_CAMPAIGN + PAGES_DEMO + PAGES_SME + PAGES_ENTDEMO + PAGES_LMS + QA_PAGES + PRESS_PAGES + EXPAND_PAGES + STACK_PAGES + INDUSTRY_ALL + PLAN_ALL + QUIZ_ALL + BRO_ALL + PROG_ALL + WEBINAR_ALL + LINKS_ALL + CATALOGUE_ALL + BATCHES_ALL + PRACTICE_ALL + LABS_ALL + MEETUP_ALL + PRACTICES_ALL + PRICING_ALL + BROCHURE_ALL
+PAGES = [HOME] + SERVICES + AEP_PAGES + CORE[1:] + MORE + CORP + ACADEMY + EVENTS + CASE_PAGES + KB_PAGES + GROWTH_PAGES + TOPIC_INDEX + INSIGHTS_PAGES + PAGES_CXO + PAGES_CAMPAIGN + PAGES_DEMO + PAGES_SME + PAGES_ENTDEMO + PAGES_LMS + QA_PAGES + PRESS_PAGES + EXPAND_PAGES + STACK_PAGES + INDUSTRY_ALL + PLAN_ALL + QUIZ_ALL + BRO_ALL + PROG_ALL + WEBINAR_ALL + LINKS_ALL + CATALOGUE_ALL + BATCHES_ALL + PRACTICE_ALL + LABS_ALL + MEETUP_ALL + PRACTICES_ALL + PRICING_ALL + BROCHURE_ALL + TESTSERIES_ALL
 PAGES = [q for q in PAGES if not (q['path'] == CXO_MAIN and q.get('course_name') != 'CXO Hive: Executive MarTech & AI Leadership Program')]
 
 TOPICS = [
@@ -1167,6 +1168,12 @@ def write_child_sitemaps():
         body = "\n".join(f"  <url><loc>{e(abs_url(p['path']))}</loc>{('<lastmod>' + str(p['date']) + '</lastmod>') if p.get('date') else ''}</url>" for p in nw)
         write("sitemap-new.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {ns}>\n{body}\n</urlset>\n')
         index.append("sitemap-new.xml")
+    for _fn, _pre in (("sitemap-tests.xml", "test-series/"), ("sitemap-career.xml", "career/")):
+        _tp = [p for p in PAGES if p["path"].startswith(_pre) and not str(p.get("robots", "")).startswith("noindex")]
+        if _tp:
+            body = "\n".join(f"  <url><loc>{e(abs_url(p['path']))}</loc>{('<lastmod>' + str(p['date']) + '</lastmod>') if p.get('date') else ''}</url>" for p in _tp)
+            write(_fn, f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {ns}>\n{body}\n</urlset>\n')
+            index.append(_fn)
     # sitemapauto.xml: every indexable page, regenerated on each build (superset of sitemap-new.xml)
     _au, _seen_au = [], set()
     for p in PAGES:

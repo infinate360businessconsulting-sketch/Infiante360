@@ -12,4 +12,6 @@ NEW_PATHS = [
     "guides/ajo-campaigns-vs-journeys.html", "insights/cloud-for-customer-data.html", "insights/workflow-automation.html",
     "services/adobe-analytics.html", "stacks/crm-marketing-automation.html", "adobe-experience-platform/datasets.html",
     "solutions/customer-360.html", "academy/community.html",
+    # test series and career tools, 30 Nov 2026
+    "test-series/index.html", "career/assessment.html", "career/free-mentoring-session.html", "career/job-roles.html",
 ]
