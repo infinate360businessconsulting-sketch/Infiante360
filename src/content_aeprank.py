@@ -423,7 +423,7 @@ def role_page(r):
         answer=ans, schema="WebPage", category="Career roles", date=DATE, sections=secs,
         faqs=[(f"Is this a {title} job posting?", "No. It is career guidance. We do not list vacancies here."), (f"Can Infiante360 guarantee me a {title} role?", "No. We help you prepare and plan, and we do not guarantee outcomes.")],
         related=["career-roles/index.html", "career/free-mentoring-session.html", "test-series/index.html"],
-        sources=[SRC[src]], aep=(src in ("aep", "sdk", "cja", "ajo")),
+        sources=([SRC[src]] if src else None), aep=(src in ("aep", "sdk", "cja", "ajo")),
     )
 
 
@@ -449,12 +449,12 @@ ROLE_HUB = dict(
 AEPRANK_ALL = [ASK_HUB] + ASK_PAGES + [ROLE_HUB] + ROLE_PAGES
 
 # ------------------------------------------------------------------ question finder (all 185 distinct P1 questions -> published pages)
-def _finder():
+def _finder(role_pages=None):
     import csv, os
     from content_testseries import lead_form
     path = os.path.join(os.path.dirname(__file__), "..", "data", "seo", "chatgpt_p1_shortlist.csv")
     rows = list(csv.DictReader(open(path, encoding="utf-8")))
-    hubs = {p["h1"].split(":")[0].strip().lower(): p["path"] for p in ROLE_PAGES}
+    hubs = {p["h1"].split(":")[0].strip().lower(): p["path"] for p in (role_pages or ROLE_PAGES)}
     fallback = {"Adobe Experience Platform & RT-CDP": "ask/how-to-implement-adobe-experience-platform.html",
                 "Adobe Journey Orchestration": "ask/how-to-build-your-first-ajo-journey.html",
                 "Adobe Analytics & Experimentation": "ask/how-to-migrate-from-adobe-analytics-to-cja.html",
