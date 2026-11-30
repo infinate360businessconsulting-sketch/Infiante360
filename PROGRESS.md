@@ -199,3 +199,4 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 - Batch 5 (30 Nov 2026): role hubs 41-60 (content_aeprank3.py, 60 hubs) and sets 61-70 (ts_q_more4.py; 70 sets / 700 questions; 300 remain). Finder remapped to all 60 hubs.
 - Batch 6 (30 Nov 2026): sets 71-80 in src/ts_q_more5.py; 80 sets / 800 questions; 200 remain.
 - Batch 7 (30 Nov 2026): sets 81-90 in src/ts_q_more6.py; 90 sets / 900 questions; 100 remain.
+- Test series sets 91-100 (1,000 questions total) added: src/ts_q_more7.py
