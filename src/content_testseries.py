@@ -168,8 +168,8 @@ def assessment_html():
     js = ("<script>(function(){var N=%s,P=%s,L=%s,f=document.getElementById('as-form'),r=document.getElementById('as-result');"
           "f.addEventListener('submit',function(ev){ev.preventDefault();var c=[0,0,0,0,0],n=0;for(var i=0;i<%d;i++){var s=f.querySelector('input[name=aq'+i+']:checked');if(s){c[+s.value]++;n++}}"
           "if(n<%d){r.hidden=false;r.innerHTML='<p>Please answer every question.</p>';return}var b=0;for(var k=1;k<5;k++)if(c[k]>c[b])b=k;"
-          "r.hidden=false;r.innerHTML='<h2>Your best-fit track: '+N[b]+'</h2><p>Suggested programme: <a href=\"'+L[b]+'\">'+P[b]+'</a>. This is a guide based on your interests, not a verdict on your ability.</p><p>Register below to get your personalised plan and a free mentoring session.</p>';"
-          "var h=document.querySelector('input[name=assessment_result]');if(h)h.value=N[b];window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'assessment_complete',track:N[b]});"
+          "r.hidden=false;r.innerHTML='<h2>Your best-fit track: '+N[b]+'</h2><p>Suggested programme: <a id=\"as-prog\">'+P[b]+'</a>. This is a guide based on your interests, not a verdict on your ability.</p><p>Register below to get your personalised plan and a free mentoring session.</p>';"
+          "document.getElementById('as-prog').setAttribute('href',L[b]);var h=document.querySelector('input[name=assessment_result]');if(h)h.value=N[b];window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'assessment_complete',track:N[b]});"
           "document.getElementById('as-lead').hidden=false;document.getElementById('as-lead').scrollIntoView()})})();</script>") % (names, progs, links, len(AQ), len(AQ))
     return f'<form id="as-form" class="form">{qs}<button class="btn btn-primary" type="submit">Show my best-fit track</button></form><div id="as-result" class="card" hidden role="status" aria-live="polite"></div>{js}'
 
