@@ -1167,6 +1167,16 @@ def write_child_sitemaps():
         body = "\n".join(f"  <url><loc>{e(abs_url(p['path']))}</loc>{('<lastmod>' + str(p['date']) + '</lastmod>') if p.get('date') else ''}</url>" for p in nw)
         write("sitemap-new.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {ns}>\n{body}\n</urlset>\n')
         index.append("sitemap-new.xml")
+    # sitemapauto.xml: every indexable page, regenerated on each build (superset of sitemap-new.xml)
+    _au, _seen_au = [], set()
+    for p in PAGES:
+        if p["path"] not in _seen_au and not str(p.get("robots", "")).startswith("noindex"):
+            _seen_au.add(p["path"])
+            _au.append(p)
+    if _au:
+        body = "\n".join(f"  <url><loc>{e(abs_url(p['path']))}</loc>{('<lastmod>' + str(p['date']) + '</lastmod>') if p.get('date') else ''}</url>" for p in _au)
+        write("sitemapauto.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {ns}>\n{body}\n</urlset>\n')
+        index.append("sitemapauto.xml")
     from videos import video_sitemap  # writes nothing until an approved, transcribed video is registered
     _vx = video_sitemap(BASE)
     if _vx:

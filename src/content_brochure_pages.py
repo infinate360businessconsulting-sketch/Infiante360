@@ -67,3 +67,26 @@ AEP_COURSE = course_page(
 )
 
 BROCHURE_ALL = [CAP, DELIVERY, AEP_COURSE]
+
+
+SNOW = dict(
+    path="services/snowflake-data-modernization.html", nav="Snowflake modernization", bands=True,
+    title="Snowflake Data Modernization Consulting for Customer Data",
+    desc="Plan and run a move to Snowflake: assess your current data estate, design the model, migrate in phases and operate it with governance and cost control.",
+    h1="Snowflake data modernization consulting",
+    kicker="Services · Cloud data",
+    keywords=["snowflake consulting", "snowflake data modernization", "data warehouse migration to snowflake", "snowflake for customer data", "cloud data warehouse modernization"],
+    answer="Snowflake data modernization moves reporting and customer data from fragmented or on-premises systems into one governed cloud platform. A sound programme assesses the current estate, designs the data model and security, migrates in phases, validates results against the source and then runs the platform with cost and quality controls. Independent advice helps choose scope and sequence.",
+    schema="Service", hero_cta=("Request an architecture review", "https://infiante360techacademy.com/lp/aep-architecture-review.html"),
+    sections=[
+        ("Our four-step approach", '<div class="grid-2"><div class="card"><h3>1. Assess</h3><p>Inventory sources, pipelines, reports, owners, data quality and security needs. Decide what to move, retire or rebuild.</p></div><div class="card"><h3>2. Plan and design</h3><p>Define the target model, naming, access roles, environments and migration waves. Agree success measures and a rollback plan.</p></div><div class="card"><h3>3. Migrate and validate</h3><p>Move data in phases. Reconcile counts and key business figures with the source before switching users over.</p></div><div class="card"><h3>4. Operate and improve</h3><p>Set monitoring, data-quality tests, cost controls and a release process, then refine with your team.</p></div></div>', "plain", "Approach"),
+        ("What the platform can serve", '<ul class="checklist cols-2"><li>Enterprise reporting and analytics</li><li>Customer 360 and audience modelling</li><li>Structured and semi-structured data</li><li>Data sharing with approved partners</li><li>Feature tables for data science</li><li>Feeds into marketing and CDP tools</li></ul><p>For the marketing side, read <a href="snowflake-martech-integration.html">Snowflake and MarTech integration</a> and <a href="cloud-data-platforms.html">cloud data platforms</a>.</p>', "alt", "Use cases"),
+        ("Decisions to make early", '<ul><li><strong>Scope:</strong> which domains move first and which stay where they are.</li><li><strong>Data model:</strong> raw, cleaned and business layers, and who owns each.</li><li><strong>Security:</strong> roles, masking and handling of personal data under your policies.</li><li><strong>Cost:</strong> compute sizing, schedules and who sees the bill.</li><li><strong>Skills:</strong> who runs it after go-live and what training they need.</li></ul>', "plain", "Design"),
+        ("Common risks", '<ul><li>Lifting and shifting old structures without cleaning them.</li><li>No reconciliation plan, so trust in the new numbers is low.</li><li>Unmanaged compute spend.</li><li>Personal data copied without consent or retention rules.</li></ul><p>We plan for each of these up front. We do not promise specific speed or cost results, since they depend on your workloads.</p>', "alt", "Risks"),
+        ("Related reading", '<p>See <a href="data-engineering.html">data engineering for CDPs</a>, <a href="delivery-approach.html">our delivery approach</a> and the <a href="../guides/snowflake-incremental-load-lab.html">Snowflake incremental load lab</a>.</p>', "plain", "Next step"),
+    ],
+    faqs=[("Are you a Snowflake partner?", "We do not claim Snowflake partner status. Snowflake is a trademark of Snowflake Inc., and our advice is independent."),
+          ("Do we have to migrate everything?", "No. Many programmes move the highest-value domains first and leave stable systems in place.")],
+    related=["services/snowflake-martech-integration.html", "services/cloud-data-platforms.html", "services/data-engineering.html"],
+)
+BROCHURE_ALL.append(SNOW)
