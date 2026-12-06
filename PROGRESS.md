@@ -201,3 +201,4 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 - Batch 7 (30 Nov 2026): sets 81-90 in src/ts_q_more6.py; 90 sets / 900 questions; 100 remain.
 - Test series sets 91-100 (1,000 questions total) added: src/ts_q_more7.py
 - 30 Nov 2026: 310 new questions (sets 101-131; every track now has 100+), src/content_exams.py: 11 track exams + mixed exam of 100 questions each, registration gate (name, email, phone, LinkedIn) + 4-step walkthrough, test-series/exams.html. Exam pages noindex; local build not run (CI validates).
+- 6 Dec 2026: replaced the personal name with the company name site-wide (src, corporate, lms-site, content, scripts); footer legal-name line now shows the company only. Person schema name now holds the company name (owner decision); CI validates.

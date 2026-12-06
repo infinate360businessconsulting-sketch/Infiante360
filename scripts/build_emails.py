@@ -73,7 +73,7 @@ def build(key, s):
 <a href="{link(s)}" style="display:inline-block;padding:14px 26px;font:700 15px/20px Arial,Helvetica,sans-serif;color:#FFFFFF;text-decoration:none;border-radius:8px">{e(s['cta'])} &rarr;</a></td></tr></table>
 <p style="margin:12px 0 0 0;font:13px/20px Arial,Helvetica,sans-serif;color:{MUT}">Prefer to pick a time directly? <a href="{CAL}" style="color:{IND}">Open my calendar</a> or WhatsApp <a href="{CFG['whatsapp']}" style="color:{IND}">+91 82968 93895</a>.</p></td></tr>
 <tr><td class="p" style="padding:18px 30px 6px 30px;font:15px/24px Arial,Helvetica,sans-serif;color:{INK}"><p style="margin:0 0 14px 0;color:{MUT}">P.S. {e(s['ps'])}</p>
-<p style="margin:0">Regards,<br><strong>Pavan Babu Gandla</strong><br><span style="color:{MUT};font-size:13px">Founder, Infinate360 &middot; Adobe MarTech, customer data and agentic AI</span></p></td></tr>
+<p style="margin:0">Regards,<br><strong>Infiante360 Business Consulting and Tech Academy</strong><br><span style="color:{MUT};font-size:13px">Founder, Infinate360 &middot; Adobe MarTech, customer data and agentic AI</span></p></td></tr>
 <tr><td style="padding:18px 30px 24px 30px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #E2E8F0;padding-top:14px;font:11px/17px Arial,Helvetica,sans-serif;color:{MUT}">
 Sent by Infiante360 Business Consulting & Tech Academy. Independent and not affiliated with or endorsed by Adobe. Training and advisory outcomes depend on participation and execution; no job, salary, certification or business result is guaranteed.<br>
 {e(reason)} If this is not relevant, reply STOP or <a href="mailto:{EMAIL}?subject=STOP" style="color:{MUT}">click here</a> and I will not contact you again.<br>{{{{postal_address}}}}</td></tr></table></td></tr>
@@ -82,7 +82,7 @@ Sent by Infiante360 Business Consulting & Tech Academy. Independent and not affi
 
 
 def text(key, s):
-    return "\n".join([f"Subject: {s['subject']}", "", "Hi {{first}},", "", s["lead"], ""] + [f"- {b}" for b in s["bullets"]] + ["", f"{s['cta']}: {link(s)}", f"Calendar: {CAL}", f"WhatsApp: {CFG['whatsapp']}", "", f"P.S. {s['ps']}", "", "Regards,", "Pavan Babu Gandla", "Founder, Infinate360", "",
+    return "\n".join([f"Subject: {s['subject']}", "", "Hi {{first}},", "", s["lead"], ""] + [f"- {b}" for b in s["bullets"]] + ["", f"{s['cta']}: {link(s)}", f"Calendar: {CAL}", f"WhatsApp: {CFG['whatsapp']}", "", f"P.S. {s['ps']}", "", "Regards,", "Infiante360 Business Consulting and Tech Academy", "Founder, Infinate360", "",
                   "Independent; not affiliated with Adobe. No job, salary, certification or business result is guaranteed.",
                   "If this is not relevant, reply STOP and I will not contact you again. {{postal_address}}", ""])
 

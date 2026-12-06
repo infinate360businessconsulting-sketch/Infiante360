@@ -65,7 +65,7 @@ CORE = [
         desc="About Infiante360: Adobe MarTech consulting and learning focused on AEP, customer data, analytics, data engineering and Agentic AI.",
         h1="About Infiante360",
         kicker="Learn · Build · Transform · Lead",
-        keywords=["about infiante360", "infiante360 tech academy", "pavan babu gandla", "adobe martech consultant", "martech academy india"],
+        keywords=["about infiante360", "infiante360 tech academy", "Infiante360 Business Consulting and Tech Academy", "adobe martech consultant", "martech academy india"],
         answer="Infiante360 is a practical learning and enterprise enablement brand focused on Adobe MarTech, customer data, analytics, data engineering, Agentic AI and digital transformation. It combines consulting for enterprises with hands-on training for teams and individual professionals.",
         schema="AboutPage",
         sections=[
@@ -74,7 +74,7 @@ CORE = [
 <p>Our work spans <a href="adobe-experience-platform/index.html">Adobe Experience Platform</a>, XDM, identity, <a href="services/real-time-cdp.html">Real-Time CDP</a>, <a href="services/adobe-journey-optimizer.html">Journey Optimizer</a>, <a href="services/customer-journey-analytics.html">Customer Journey Analytics</a>, Adobe Analytics, <a href="services/web-sdk-adobe-tags.html">Web SDK</a>, APIs, <a href="services/agentic-ai-mcp.html">Agentic AI and MCP</a>, <a href="services/data-engineering.html">data engineering</a> and enterprise architecture.</p>"""),
             ("Leadership", """
 <div class="card person">
-<h3>Pavan Babu Gandla</h3>
+<h3>Infiante360 Business Consulting and Tech Academy</h3>
 <p class="muted">Founder &middot; Digital Transformation &amp; MarTech Leader</p>
 <p>Pavan works as a MarTech and data architect focused on Adobe Experience Cloud, customer data architecture and Agentic AI, advising enterprise data, technology and marketing leaders.</p>
 <p><a href="https://www.martechconsultant.tech/Pavan.html" rel="noopener" target="_blank">Consulting profile</a> &middot; <a href="https://linkedin.com/in/pavanbabu1" rel="noopener" target="_blank">LinkedIn</a></p>

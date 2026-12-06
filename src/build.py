@@ -485,7 +485,7 @@ def contact_block(p):
 <li><strong>WhatsApp / phone</strong><a href="{WHATSAPP}" rel="noopener" target="_blank">{PHONE_DISPLAY}</a></li>
 <li><strong>Email</strong><a href="mailto:{EMAIL}">{EMAIL}</a></li>
 <li><strong>Book a call</strong><a href="{BOOKING}" rel="noopener" target="_blank">Choose a time in the calendar</a></li>
-<li><strong>LinkedIn</strong><a href="{LINKEDIN_PERSON}" rel="noopener" target="_blank">Pavan Babu Gandla</a></li>
+<li><strong>LinkedIn</strong><a href="{LINKEDIN_PERSON}" rel="noopener" target="_blank">Infiante360 Business Consulting and Tech Academy</a></li>
 </ul>
 </aside></div>"""
 
@@ -554,7 +554,7 @@ ABOUT_FOOTER = """<section class="footer-about" aria-labelledby="fa-h"><h2 id="f
 <h3>Our approach</h3><p>We believe successful transformation is not just about implementing technology. It is about connecting people, data, processes, platforms, and business objectives. Our methodology: <strong>Discover &rarr; Design &rarr; Build &rarr; Integrate &rarr; Activate &rarr; Measure &rarr; Optimize</strong>. This helps organizations move from disconnected systems and fragmented customer data toward real-time, intelligent, personalized, and measurable customer experiences.</p>
 </div><div>
 <h3>What we do</h3><ul><li>Digital Transformation &amp; Technology Consulting</li><li>Adobe Experience Platform (AEP) &amp; Real-Time CDP</li><li>Adobe Journey Optimizer (AJO)</li><li>Customer Journey Analytics (CJA) &amp; Adobe Analytics</li><li>Customer 360 &amp; Data Strategy</li><li>MarTech &amp; Customer Experience Architecture</li><li>AI &amp; Agentic AI Solutions</li><li>Data Engineering, Cloud &amp; Analytics</li><li>Marketing Automation &amp; Personalization</li><li>Architecture Reviews, Assessments &amp; Optimization</li><li>Corporate Training &amp; Technology Enablement</li></ul>
-<h3>Founder track record</h3><p>As stated by our founder, Pavan Babu Gandla: <strong>15+ years of experience</strong> and <strong>37+ projects delivered</strong>, with work across BFSI, Retail &amp; E-commerce, Healthcare, Travel &amp; Hospitality, Manufacturing, Education, and Media &amp; Entertainment. These figures are the founder&rsquo;s own and are not independently verified. No client is named or implied to endorse us.</p>
+<h3>Founder track record</h3><p>As stated by our founder, Infiante360 Business Consulting and Tech Academy: <strong>15+ years of experience</strong> and <strong>37+ projects delivered</strong>, with work across BFSI, Retail &amp; E-commerce, Healthcare, Travel &amp; Hospitality, Manufacturing, Education, and Media &amp; Entertainment. These figures are the founder&rsquo;s own and are not independently verified. No client is named or implied to endorse us.</p>
 <h3>Why Infiante360</h3><p>We bring together technical expertise, enterprise consulting experience, and practical implementation knowledge to help clients reduce complexity, accelerate delivery, improve customer engagement, and create sustainable business value from their technology investments.</p>
 <p><strong>Vision:</strong> To help organizations build intelligent, connected, and future-ready digital businesses through technology, data, AI, and customer experience innovation.</p>
 <p><strong>Mission:</strong> Make enterprise technology simpler, smarter, and more valuable for the business.</p>
@@ -620,12 +620,12 @@ def jsonld(p):
         graph.append(org_node())
         graph.append({"@type": "WebSite", "@id": SITE_ID, "url": BASE, "name": BRAND, "publisher": {"@id": ORG_ID}, "inLanguage": "en"})
     if p["path"] == "pavan-babu-gandla.html":
-        graph.append({"@type": "Person", "@id": PERSON_ID, "name": "Pavan Babu Gandla", "jobTitle": "Digital Transformation & MarTech Leader",
+        graph.append({"@type": "Person", "@id": PERSON_ID, "name": "Infiante360 Business Consulting and Tech Academy", "jobTitle": "Digital Transformation & MarTech Leader",
                       "worksFor": {"@id": ORG_ID}, "url": url, "sameAs": [LINKEDIN_PERSON, PORTFOLIO],
                       "knowsAbout": ["Adobe Experience Platform", "Real-Time CDP", "Adobe Journey Optimizer", "Customer Journey Analytics", "Enterprise architecture", "Agentic AI"]})
     if p["path"] == "about-us.html":
         graph.append(org_node())
-        graph.append({"@type": "Person", "@id": PERSON_ID, "name": "Pavan Babu Gandla", "jobTitle": "Digital Transformation & MarTech Leader",
+        graph.append({"@type": "Person", "@id": PERSON_ID, "name": "Infiante360 Business Consulting and Tech Academy", "jobTitle": "Digital Transformation & MarTech Leader",
                       "worksFor": {"@id": ORG_ID}, "url": PORTFOLIO, "sameAs": [LINKEDIN_PERSON, PORTFOLIO]})
     page_type = {"Article": "WebPage", "HowTo": "WebPage", "Service": "WebPage", "Course": "WebPage"}.get(p["schema"], p["schema"])
     page = {"@type": page_type, "@id": url + "#webpage", "url": url, "name": p["title"], "description": p["desc"],

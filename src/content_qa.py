@@ -18,7 +18,7 @@ def cites(ids):
 def cta(rel):
     return (f'<p>Need help applying this? <a class="btn btn-primary" href="{rel}contact-us.html">Ask us via the form</a> '
             f'<a class="btn btn-ghost" href="{WA}">WhatsApp +91 82968 93895</a> '
-            f'<a class="btn btn-ghost" href="{LI}" rel="noopener" target="_blank">LinkedIn: Pavan Babu Gandla</a></p>')
+            f'<a class="btn btn-ghost" href="{LI}" rel="noopener" target="_blank">LinkedIn: Infiante360 Business Consulting and Tech Academy</a></p>')
 
 def topic_page(t):
     secs = []
