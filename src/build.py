@@ -742,6 +742,7 @@ def head(p, robots="index,follow,max-image-preview:large,max-snippet:-1", canoni
 <meta name="twitter:image" content="{BASE}assets/og-image.png">
 <link rel="icon" href="{a('favicon-64.png')}" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="{a('logo-512.png')}">
+<link rel="manifest" href="{BASE}manifest.webmanifest">
 <link rel="sitemap" type="application/xml" href="{BASE}sitemap.xml">
 <link rel="alternate" type="application/rss+xml" title="{BRAND} - guides and case studies" href="{BASE}rss.xml">
 {analytics_head()}
@@ -1253,6 +1254,8 @@ def main():
     if os.path.isdir(os.path.join(ROOT, "zohoverify")):
         shutil.copytree(os.path.join(ROOT, "zohoverify"), os.path.join(OUT, "zohoverify"), dirs_exist_ok=True)
     import glob as _glob  # IndexNow verification key: public token served at the site root (Vercel serves build output only)
+    for _k in _glob.glob(os.path.join(ROOT, "pwa", "*")):  # PWA manifest, service worker and offline page at the site root (Android app wrapper)
+        shutil.copy(_k, os.path.join(OUT, os.path.basename(_k)))
     for _k in _glob.glob(os.path.join(ROOT, "indexnow", "*.txt")) + _glob.glob(os.path.join(ROOT, "indexnow", "BingSiteAuth.xml")):  # Bing verification file served at the root
         shutil.copy(_k, os.path.join(OUT, os.path.basename(_k)))
     write("admin/dashboard.html", dashboard_html())

@@ -254,3 +254,6 @@
     start();
   });
 })();
+
+// Register the offline-fallback service worker (network first; never caches pages).
+if ("serviceWorker" in navigator) { window.addEventListener("load", function () { try { navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(function () {}); } catch (e) { /* ignore */ } }); }

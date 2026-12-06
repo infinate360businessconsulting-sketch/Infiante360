@@ -1,0 +1,22 @@
+{
+  "packageId": "com.infiante360.techacademy",
+  "host": "infiante360techacademy.com",
+  "name": "Infiante360 Tech Academy",
+  "launcherName": "Infiante360",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#0b1730",
+  "navigationColor": "#0b1730",
+  "backgroundColor": "#011029",
+  "enableNotifications": false,
+  "startUrl": "/?utm_source=android_app&utm_medium=twa",
+  "iconUrl": "https://infiante360techacademy.com/assets/icon-512.png",
+  "maskableIconUrl": "https://infiante360techacademy.com/assets/icon-maskable-512.png",
+  "webManifestUrl": "https://infiante360techacademy.com/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "appVersionName": "1.0.0",
+  "appVersion": "1",
+  "signingKey": { "path": "./release.keystore", "alias": "infiante360" },
+  "minSdkVersion": 21,
+  "generatorApp": "bubblewrap-cli"
+}

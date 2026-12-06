@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Infiante360 Tech Academy",
+  "short_name": "Infiante360",
+  "description": "Adobe Experience Cloud, MarTech and Agentic AI learning, practice tests and career tools.",
+  "start_url": "/?utm_source=android_app&utm_medium=twa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#011029",
+  "theme_color": "#0b1730",
+  "lang": "en-IN",
+  "categories": ["education"],
+  "icons": [
+    {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Practice tests", "url": "/test-series/index.html"},
+    {"name": "100-question exams", "url": "/test-series/exams.html"},
+    {"name": "Career assessment", "url": "/career/assessment.html"}
+  ]
+}

@@ -8,3 +8,8 @@ assets/visuals/*/base/
 
 lab-invites.csv
 lab-invite-emails.md
+
+release.keystore
+*.jks
+android/*.aab
+android/*.apk
