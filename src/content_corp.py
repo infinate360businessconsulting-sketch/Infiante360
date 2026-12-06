@@ -173,13 +173,13 @@ CORP = [
     dict(
         path="pavan-babu-gandla.html",
         bands=True,
-        title="Infiante360 Business Consulting and Tech Academy | Digital Transformation & MarTech Leader",
-        desc="Infiante360 Business Consulting and Tech Academy, founder of Infiante360: Digital Transformation and MarTech leader focused on Adobe Experience Cloud, customer data and Agentic AI.",
+        title="Infiante360 Business Consulting and Tech Academy | MarTech Leader",
+        desc="Infiante360 Business Consulting and Tech Academy: Digital Transformation and MarTech leadership across Adobe Experience Cloud, customer data and Agentic AI.",
         h1="Infiante360 Business Consulting and Tech Academy",
         kicker="Founder · Digital Transformation & MarTech Leader",
         lede="Adobe Experience Cloud SME and Agentic AI architect helping enterprises turn customer data into revenue, retention and real-time intelligence.",
         keywords=["Infiante360 Business Consulting and Tech Academy", "adobe experience cloud sme", "martech consultant india", "agentic ai architect", "fractional cdo martech"],
-        answer="Infiante360 Business Consulting and Tech Academy is the founder of Infiante360 and a Digital Transformation and MarTech leader. He focuses on Adobe Experience Platform, Real-Time CDP, Journey Optimizer, Customer Journey Analytics, enterprise architecture and Agentic AI, advising CDOs, CTOs and CMOs on customer data and AI transformation.",
+        answer="Infiante360 Business Consulting and Tech Academy is a Digital Transformation and MarTech consulting and training business. It focuses on Adobe Experience Platform, Real-Time CDP, Journey Optimizer, Customer Journey Analytics, enterprise architecture and Agentic AI, advising CDOs, CTOs and CMOs on customer data and AI transformation.",
         schema="ProfilePage",
         hero_cta=("Book a discovery call", "https://calendar.app.google/5CHbD1hmQBHxcJyy5"),
         sections=[

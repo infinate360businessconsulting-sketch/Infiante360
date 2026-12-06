@@ -44,7 +44,7 @@ EV_CTA = f'''<p><strong>{e(CM["badge"])}.</strong> {e(CM["dates_note"])}</p>
 PAGES_ENTDEMO = [dict(
  path=PATH, nav="Enterprise MarTech demo",
  title="Exclusive Live Enterprise MarTech & Agentic AI Demo | Infiante360",
- desc="Register for a live demo of Adobe Experience Platform, Real-Time CDP, Journey Optimizer, CJA and Agentic AI architecture, led by Infiante360 Business Consulting and Tech Academy.",
+ desc="Register for a live demo of Adobe Experience Platform, Real-Time CDP, Journey Optimizer and Agentic AI, led by Infiante360 Business Consulting and Tech Academy.",
  h1="See the Future of Enterprise MarTech and Agentic AI",
  kicker="Exclusive live demo · Infiante360 Business Consulting",
  keywords=["enterprise martech demo", "adobe experience platform demo", "real-time cdp demo", "agentic ai martech", "adobe experience cloud consulting"],
