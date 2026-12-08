@@ -28,6 +28,7 @@ from content_more import MORE  # noqa: E402
 from content_home import HOME  # noqa: E402
 from content_corp import CORP  # noqa: E402
 from content_academy import ACADEMY  # noqa: E402
+import content_academy_lp  # noqa: E402,F401  (patches the academy landing page in place)
 from content_events import EVENTS  # noqa: E402
 from content_cases import CASE_PAGES, SIMULATORS, REGISTER, WHATSAPP_MSG, LMS, BROCHURE, LI_GROUP  # noqa: E402
 from content_kb import KB_PAGES  # noqa: E402
