@@ -74,8 +74,8 @@ BASE = os.environ.get("SITE_BASE") or (f"https://{_VERCEL}/" if _VERCEL else "ht
 TODAY = os.environ.get("SITE_LASTMOD", dt.date.today().isoformat())
 
 BRAND = "Infiante360"
-LEGAL_NAME = "Infiante360 Business Consulting & Tech Academy"
-LEGAL_NAME_HTML = "Infiante360 Business Consulting &amp; Tech Academy"
+LEGAL_NAME = "Pavan Babu Gandla"
+LEGAL_NAME_HTML = "Pavan Babu Gandla"
 BRAND_FULL = "Infiante360 Business Consulting &amp; Tech Academy"
 PHONE_ALT_E164 = "+919490164044"  # structured data only; not displayed on pages
 PHONE_E164 = "+918296893895"

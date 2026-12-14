@@ -204,3 +204,4 @@ New guide pages (5 queued service pages await approval; Adobe Commerce blocked o
 - 6 Dec 2026: replaced the personal name with the company name site-wide (src, corporate, lms-site, content, scripts); footer legal-name line now shows the company only. Person schema name now holds the company name (owner decision); CI validates.
 - 6 Dec 2026: Android TWA package prepared (pwa/, android/, docs/android). Not built or published; needs owner Play account and signing key.
 - 8 Dec 2026: academy/index.html refreshed via src/content_academy_lp.py (path chooser, at-a-glance facts, free-practice section, reordered). Gallery fetch returned only an index, so layout follows general landing-page conventions.
+- 14 Dec 2026: legal name restored to Pavan Babu Gandla in legal-name lines (footers in corporate/ and lms-site/, LEGAL_NAME in src/build.py, Who operates this website section). Other mentions still use the company name.
