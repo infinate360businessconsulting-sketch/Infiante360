@@ -825,6 +825,126 @@
      "page": null
     }
    ]
+  },
+  {
+   "category": "Project & Agile Delivery",
+   "courses": [
+    {
+     "title": "Agile and Scrum Foundations",
+     "status": "published",
+     "page": "academy/courses/agile-and-scrum-foundations-training.html"
+    },
+    {
+     "title": "Scrum Master Basics",
+     "status": "published",
+     "page": "academy/courses/scrum-master-basics-training.html"
+    },
+    {
+     "title": "PMI-ACP Exam Preparation",
+     "status": "published",
+     "page": "academy/courses/pmi-acp-exam-preparation-training.html"
+    },
+    {
+     "title": "Scaled Agile Framework Concepts",
+     "status": "published",
+     "page": "academy/courses/scaled-agile-framework-concepts-training.html"
+    },
+    {
+     "title": "Agile Adoption and Transformation",
+     "status": "published",
+     "page": "academy/courses/agile-adoption-and-transformation-training.html"
+    },
+    {
+     "title": "Business Analysis Basics",
+     "status": "published",
+     "page": "academy/courses/business-analysis-basics-training.html"
+    }
+   ]
+  },
+  {
+   "category": "Data Science & Applied AI",
+   "courses": [
+    {
+     "title": "Time Series Analysis",
+     "status": "published",
+     "page": "academy/courses/time-series-analysis-training.html"
+    },
+    {
+     "title": "Natural Language Processing and Text Mining",
+     "status": "published",
+     "page": "academy/courses/natural-language-processing-and-text-mining-training.html"
+    },
+    {
+     "title": "Generative AI and ChatGPT Essentials",
+     "status": "published",
+     "page": "academy/courses/generative-ai-and-chatgpt-essentials-training.html"
+    },
+    {
+     "title": "Cloud Computing Foundations",
+     "status": "published",
+     "page": "academy/courses/cloud-computing-foundations-training.html"
+    }
+   ]
+  },
+  {
+   "category": "DevOps Tooling",
+   "courses": [
+    {
+     "title": "Puppet Configuration Management",
+     "status": "published",
+     "page": "academy/courses/puppet-configuration-management-training.html"
+    },
+    {
+     "title": "Chef Configuration Management",
+     "status": "published",
+     "page": "academy/courses/chef-configuration-management-training.html"
+    }
+   ]
+  },
+  {
+   "category": "Snowflake Specialist Topics",
+   "courses": [
+    {
+     "title": "Snowflake Data Pipelines on AWS",
+     "status": "published",
+     "page": "academy/courses/snowflake-data-pipelines-on-aws-training.html"
+    },
+    {
+     "title": "Snowflake Scripting and Stored Procedures",
+     "status": "published",
+     "page": "academy/courses/snowflake-scripting-and-stored-procedures-training.html"
+    },
+    {
+     "title": "SnowPro Core Certification Preparation",
+     "status": "published",
+     "page": "academy/courses/snowpro-core-certification-preparation-training.html"
+    },
+    {
+     "title": "Snowflake with dbt",
+     "status": "published",
+     "page": "academy/courses/snowflake-with-dbt-training.html"
+    },
+    {
+     "title": "Apache Iceberg and Snowflake",
+     "status": "published",
+     "page": "academy/courses/apache-iceberg-and-snowflake-training.html"
+    },
+    {
+     "title": "Snowflake Dynamic Tables",
+     "status": "published",
+     "page": "academy/courses/snowflake-dynamic-tables-training.html"
+    },
+    {
+     "title": "Snowflake Native Apps",
+     "status": "published",
+     "page": "academy/courses/snowflake-native-apps-training.html"
+    },
+    {
+     "title": "Snowflake Data Engineer Interview Preparation",
+     "status": "published",
+     "page": "academy/courses/snowflake-data-engineer-interview-preparation-training.html"
+    }
+   ]
   }
  ]
 }
