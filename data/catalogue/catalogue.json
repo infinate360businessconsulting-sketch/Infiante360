@@ -36,48 +36,48 @@
     },
     {
      "title": "Adobe Mobile SDK",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-mobile-sdk-training.html"
     },
     {
      "title": "Adobe Experience Platform Tags / Launch",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-experience-platform-tags-launch-training.html"
     },
     {
      "title": "Adobe Target",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-target-training.html"
     },
     {
      "title": "Adobe Campaign Classic",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-campaign-classic-training.html"
     },
     {
      "title": "Adobe Campaign Standard",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-campaign-standard-training.html"
     },
     {
      "title": "Adobe Experience Manager Sites",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-experience-manager-sites-training.html"
     },
     {
      "title": "Adobe Experience Manager Assets",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-experience-manager-assets-training.html"
     },
     {
      "title": "Adobe Workfront",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-workfront-training.html"
     },
     {
      "title": "Adobe CX Enterprise & Agentic Enablement",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/adobe-cx-enterprise-and-agentic-enablement-training.html"
     }
    ]
   },
@@ -96,63 +96,63 @@
     },
     {
      "title": "Model Context Protocol (MCP)",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/model-context-protocol-mcp-training.html"
     },
     {
      "title": "Enterprise AI Coworkers",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/enterprise-ai-coworkers-training.html"
     },
     {
      "title": "Multi-Agent Systems",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/multi-agent-systems-training.html"
     },
     {
      "title": "OpenAI API Development",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/openai-api-development-training.html"
     },
     {
      "title": "Claude API & Claude Code",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/claude-api-and-claude-code-training.html"
     },
     {
      "title": "LangChain Development",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/langchain-development-training.html"
     },
     {
      "title": "LangGraph Orchestration",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/langgraph-orchestration-training.html"
     },
     {
      "title": "Retrieval-Augmented Generation (RAG)",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/retrieval-augmented-generation-rag-training.html"
     },
     {
      "title": "LLM Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/llm-engineering-training.html"
     },
     {
      "title": "AI Marketing Automation",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ai-marketing-automation-training.html"
     },
     {
      "title": "AI Governance & Security",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ai-governance-and-security-training.html"
     },
     {
      "title": "Prompt & Context Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/prompt-and-context-engineering-training.html"
     },
     {
      "title": "Enterprise AI Workflow Automation",
@@ -166,53 +166,53 @@
    "courses": [
     {
      "title": "MarTech Architecture Masterclass",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/martech-architecture-masterclass-training.html"
     },
     {
      "title": "Customer 360 Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/customer-360-engineering-training.html"
     },
     {
      "title": "Customer Data Platform Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/customer-data-platform-architecture-training.html"
     },
     {
      "title": "Digital Marketing Technology",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/digital-marketing-technology-training.html"
     },
     {
      "title": "Marketing Automation",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/marketing-automation-training.html"
     },
     {
      "title": "Omnichannel Personalization",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/omnichannel-personalization-training.html"
     },
     {
      "title": "Customer Journey Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/customer-journey-engineering-training.html"
     },
     {
      "title": "Customer Experience Strategy",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/customer-experience-strategy-training.html"
     },
     {
      "title": "Marketing Attribution",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/marketing-attribution-training.html"
     },
     {
      "title": "Consent & Data Governance",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/consent-and-data-governance-training.html"
     }
    ]
   },
@@ -221,8 +221,8 @@
    "courses": [
     {
      "title": "Data Engineering Foundations",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/data-engineering-foundations-training.html"
     },
     {
      "title": "Advanced SQL",
@@ -231,8 +231,8 @@
     },
     {
      "title": "Python for Data Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/python-for-data-engineering-training.html"
     },
     {
      "title": "Apache Spark",
@@ -251,8 +251,8 @@
     },
     {
      "title": "Apache Airflow",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/apache-airflow-training.html"
     },
     {
      "title": "Databricks",
@@ -261,23 +261,23 @@
     },
     {
      "title": "dbt Analytics Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/dbt-analytics-engineering-training.html"
     },
     {
      "title": "Data Modeling",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/data-modeling-training.html"
     },
     {
      "title": "ETL & ELT Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/etl-and-elt-architecture-training.html"
     },
     {
      "title": "Data Quality & Observability",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/data-quality-and-observability-training.html"
     }
    ]
   },
@@ -286,18 +286,18 @@
    "courses": [
     {
      "title": "Snowflake Fundamentals",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-fundamentals-training.html"
     },
     {
      "title": "Snowflake Advanced Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-advanced-architecture-training.html"
     },
     {
      "title": "Snowpark Development",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowpark-development-training.html"
     },
     {
      "title": "Snowflake Data Engineering",
@@ -306,23 +306,23 @@
     },
     {
      "title": "Snowflake Administration",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-administration-training.html"
     },
     {
      "title": "Snowflake Cortex AI",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-cortex-ai-training.html"
     },
     {
      "title": "Snowflake Performance Optimization",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-performance-optimization-training.html"
     },
     {
      "title": "Snowflake Customer 360 & MDM",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-customer-360-and-mdm-training.html"
     }
    ]
   },
@@ -331,63 +331,63 @@
    "courses": [
     {
      "title": "AWS Cloud Practitioner Preparation",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/aws-cloud-practitioner-preparation-training.html"
     },
     {
      "title": "AWS Solutions Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/aws-solutions-architecture-training.html"
     },
     {
      "title": "AWS Data Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/aws-data-engineering-training.html"
     },
     {
      "title": "AWS Bedrock",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/aws-bedrock-training.html"
     },
     {
      "title": "Microsoft Azure Fundamentals",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-azure-fundamentals-training.html"
     },
     {
      "title": "Azure Data Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/azure-data-engineering-training.html"
     },
     {
      "title": "Google Cloud Fundamentals",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/google-cloud-fundamentals-training.html"
     },
     {
      "title": "Google Cloud Data Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/google-cloud-data-engineering-training.html"
     },
     {
      "title": "Google Vertex AI",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/google-vertex-ai-training.html"
     },
     {
      "title": "Docker & Kubernetes",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/docker-and-kubernetes-training.html"
     },
     {
      "title": "Terraform",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/terraform-training.html"
     },
     {
      "title": "CI/CD & DevOps Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ci-cd-and-devops-engineering-training.html"
     }
    ]
   },
@@ -396,53 +396,53 @@
    "courses": [
     {
      "title": "SAP S/4HANA",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-s-4hana-training.html"
     },
     {
      "title": "SAP FICO",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-fico-training.html"
     },
     {
      "title": "SAP MM",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-mm-training.html"
     },
     {
      "title": "SAP SD",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-sd-training.html"
     },
     {
      "title": "SAP ABAP",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-abap-training.html"
     },
     {
      "title": "SAP Basis",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-basis-training.html"
     },
     {
      "title": "SAP SuccessFactors",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-successfactors-training.html"
     },
     {
      "title": "SAP Business Technology Platform",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-business-technology-platform-training.html"
     },
     {
      "title": "SAP Analytics Cloud",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-analytics-cloud-training.html"
     },
     {
      "title": "SAP Integration Suite",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sap-integration-suite-training.html"
     }
    ]
   },
@@ -451,58 +451,58 @@
    "courses": [
     {
      "title": "Guidewire PolicyCenter",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-policycenter-training.html"
     },
     {
      "title": "Guidewire BillingCenter",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-billingcenter-training.html"
     },
     {
      "title": "Guidewire ClaimCenter",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-claimcenter-training.html"
     },
     {
      "title": "Guidewire InsuranceSuite",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-insurancesuite-training.html"
     },
     {
      "title": "Guidewire Integration",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-integration-training.html"
     },
     {
      "title": "Guidewire Configuration",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-configuration-training.html"
     },
     {
      "title": "Guidewire Gosu Programming",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-gosu-programming-training.html"
     },
     {
      "title": "Guidewire Cloud",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-cloud-training.html"
     },
     {
      "title": "Guidewire Business Analyst",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-business-analyst-training.html"
     },
     {
      "title": "Guidewire Testing",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-testing-training.html"
     },
     {
      "title": "Guidewire DataHub & InfoCenter",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/guidewire-datahub-and-infocenter-training.html"
     }
    ]
   },
@@ -511,43 +511,43 @@
    "courses": [
     {
      "title": "Microsoft Power BI",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-power-bi-training.html"
     },
     {
      "title": "Microsoft Power Apps",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-power-apps-training.html"
     },
     {
      "title": "Microsoft Power Automate",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-power-automate-training.html"
     },
     {
      "title": "Microsoft Dynamics 365 CRM",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-dynamics-365-crm-training.html"
     },
     {
      "title": "Microsoft Dynamics 365 Finance",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-dynamics-365-finance-training.html"
     },
     {
      "title": "Microsoft Fabric",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-fabric-training.html"
     },
     {
      "title": "Microsoft Copilot Studio",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-copilot-studio-training.html"
     },
     {
      "title": "Microsoft SQL Server",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microsoft-sql-server-training.html"
     }
    ]
   },
@@ -556,43 +556,43 @@
    "courses": [
     {
      "title": "IBM watsonx.ai",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-watsonx-ai-training.html"
     },
     {
      "title": "IBM watsonx.data",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-watsonx-data-training.html"
     },
     {
      "title": "IBM watsonx.governance",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-watsonx-governance-training.html"
     },
     {
      "title": "IBM DataStage",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-datastage-training.html"
     },
     {
      "title": "IBM API Connect",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-api-connect-training.html"
     },
     {
      "title": "IBM MQ",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-mq-training.html"
     },
     {
      "title": "IBM App Connect",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-app-connect-training.html"
     },
     {
      "title": "IBM Cloud Pak for Data",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/ibm-cloud-pak-for-data-training.html"
     }
    ]
   },
@@ -601,53 +601,53 @@
    "courses": [
     {
      "title": "Cybersecurity Fundamentals",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/cybersecurity-fundamentals-training.html"
     },
     {
      "title": "SailPoint IdentityIQ",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sailpoint-identityiq-training.html"
     },
     {
      "title": "SailPoint Identity Security Cloud",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sailpoint-identity-security-cloud-training.html"
     },
     {
      "title": "SailPoint Identity Governance",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/sailpoint-identity-governance-training.html"
     },
     {
      "title": "CyberArk Privileged Access Management",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/cyberark-privileged-access-management-training.html"
     },
     {
      "title": "CyberArk Identity Security",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/cyberark-identity-security-training.html"
     },
     {
      "title": "CyberArk Secrets Management",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/cyberark-secrets-management-training.html"
     },
     {
      "title": "Zero Trust Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/zero-trust-architecture-training.html"
     },
     {
      "title": "Cloud Security",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/cloud-security-training.html"
     },
     {
      "title": "Enterprise Identity & Access Management",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/enterprise-identity-and-access-management-training.html"
     }
    ]
   },
@@ -656,43 +656,43 @@
    "courses": [
     {
      "title": "Google Analytics 4",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/google-analytics-4-training.html"
     },
     {
      "title": "Google Tag Manager",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/google-tag-manager-training.html"
     },
     {
      "title": "Looker Studio",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/looker-studio-training.html"
     },
     {
      "title": "Tableau",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/tableau-training.html"
     },
     {
      "title": "Advanced Microsoft Excel",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/advanced-microsoft-excel-training.html"
     },
     {
      "title": "Digital Analytics Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/digital-analytics-architecture-training.html"
     },
     {
      "title": "Product Analytics",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/product-analytics-training.html"
     },
     {
      "title": "Business Intelligence & Reporting",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/business-intelligence-and-reporting-training.html"
     }
    ]
   },
@@ -701,43 +701,43 @@
    "courses": [
     {
      "title": "Python Programming",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/python-programming-training.html"
     },
     {
      "title": "Java Programming",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/java-programming-training.html"
     },
     {
      "title": "JavaScript & TypeScript",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/javascript-and-typescript-training.html"
     },
     {
      "title": "React Development",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/react-development-training.html"
     },
     {
      "title": "Node.js Development",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/node-js-development-training.html"
     },
     {
      "title": "REST API Development",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/rest-api-development-training.html"
     },
     {
      "title": "Postman API Testing",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/postman-api-testing-training.html"
     },
     {
      "title": "Microservices Architecture",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/microservices-architecture-training.html"
     }
    ]
   },

@@ -17,4 +17,5 @@ NEW_PATHS = [
     "ask/index.html", "career-roles/index.html",
     # courses, product engineering and prototyping, 19 Dec 2026
     *__import__("content_courses2").NEW_COURSE_PATHS,
+    *__import__("content_courses3").NEW_COURSE3_PATHS,
 ]
