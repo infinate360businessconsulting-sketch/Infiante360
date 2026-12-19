@@ -156,8 +156,8 @@
     },
     {
      "title": "Enterprise AI Workflow Automation",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/n8n-ai-workflow-automation-training.html"
     }
    ]
   },
@@ -226,8 +226,8 @@
     },
     {
      "title": "Advanced SQL",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/advanced-sql-training.html"
     },
     {
      "title": "Python for Data Engineering",
@@ -236,18 +236,18 @@
     },
     {
      "title": "Apache Spark",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/apache-spark-pyspark-training.html"
     },
     {
      "title": "PySpark",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/apache-spark-pyspark-training.html"
     },
     {
      "title": "Apache Kafka",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/apache-kafka-training.html"
     },
     {
      "title": "Apache Airflow",
@@ -256,8 +256,8 @@
     },
     {
      "title": "Databricks",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/databricks-lakehouse-training.html"
     },
     {
      "title": "dbt Analytics Engineering",
@@ -301,8 +301,8 @@
     },
     {
      "title": "Snowflake Data Engineering",
-     "status": "draft",
-     "page": null
+     "status": "published",
+     "page": "academy/courses/snowflake-data-engineering-training.html"
     },
     {
      "title": "Snowflake Administration",

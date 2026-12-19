@@ -63,6 +63,7 @@ from content_pricing import PRICING_ALL  # noqa: E402
 from content_brochure_pages import BROCHURE_ALL  # noqa: E402
 from content_testseries import TESTSERIES_ALL  # noqa: E402
 from content_exams import EXAMS_ALL  # noqa: E402
+from content_courses2 import COURSES2_ALL  # noqa: E402
 from content_aeprank import AEPRANK_ALL, enhance_pages  # noqa: E402
 from content_aeprank2 import AEPRANK2_ALL  # noqa: E402
 from content_aeprank3 import AEPRANK3_ALL  # noqa: E402
@@ -102,7 +103,7 @@ if GTM_ID and not re.fullmatch(r"GTM-[A-Z0-9]{4,10}", GTM_ID):
     sys.exit(f"Invalid GTM container ID: {GTM_ID!r}")
 TESTIMONIALS = [t for t in _load("testimonials.json").get("items", []) if t.get("verified") and t.get("consent")]
 
-PAGES = [HOME] + SERVICES + AEP_PAGES + CORE[1:] + MORE + CORP + ACADEMY + EVENTS + CASE_PAGES + KB_PAGES + GROWTH_PAGES + TOPIC_INDEX + INSIGHTS_PAGES + PAGES_CXO + PAGES_CAMPAIGN + PAGES_DEMO + PAGES_SME + PAGES_ENTDEMO + PAGES_LMS + QA_PAGES + PRESS_PAGES + EXPAND_PAGES + STACK_PAGES + INDUSTRY_ALL + PLAN_ALL + QUIZ_ALL + BRO_ALL + PROG_ALL + WEBINAR_ALL + LINKS_ALL + CATALOGUE_ALL + BATCHES_ALL + PRACTICE_ALL + LABS_ALL + MEETUP_ALL + PRACTICES_ALL + PRICING_ALL + BROCHURE_ALL + TESTSERIES_ALL + EXAMS_ALL + AEPRANK_ALL + AEPRANK2_ALL + AEPRANK3_ALL
+PAGES = [HOME] + SERVICES + AEP_PAGES + CORE[1:] + MORE + CORP + ACADEMY + EVENTS + CASE_PAGES + KB_PAGES + GROWTH_PAGES + TOPIC_INDEX + INSIGHTS_PAGES + PAGES_CXO + PAGES_CAMPAIGN + PAGES_DEMO + PAGES_SME + PAGES_ENTDEMO + PAGES_LMS + QA_PAGES + PRESS_PAGES + EXPAND_PAGES + STACK_PAGES + INDUSTRY_ALL + PLAN_ALL + QUIZ_ALL + BRO_ALL + PROG_ALL + WEBINAR_ALL + LINKS_ALL + CATALOGUE_ALL + BATCHES_ALL + PRACTICE_ALL + LABS_ALL + MEETUP_ALL + PRACTICES_ALL + PRICING_ALL + BROCHURE_ALL + TESTSERIES_ALL + EXAMS_ALL + AEPRANK_ALL + AEPRANK2_ALL + AEPRANK3_ALL + COURSES2_ALL
 enhance_pages(PAGES)  # conversational entry points on existing hub pages (30 Nov 2026)
 PAGES = [q for q in PAGES if not (q['path'] == CXO_MAIN and q.get('course_name') != 'CXO Hive: Executive MarTech & AI Leadership Program')]
 
@@ -666,7 +667,7 @@ def jsonld(p):
         graph.append({"@type": "Course", "@id": url + "#course", "name": p.get("course_name", "Adobe MarTech + Agentic AI Career Accelerator"),
                       "description": p["answer"], "provider": {"@id": ORG_ID}, "url": url, "inLanguage": "en",
                       "teaches": p.get("teaches", ["Adobe Experience Platform", "Real-Time CDP", "Adobe Journey Optimizer", "Customer Journey Analytics", "Adobe Web SDK", "Agentic AI and MCP"]),
-                      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": p.get("course_workload", "P90D")},
+                      **({"hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": p.get("course_workload", "P90D")}} if p.get("course_workload", "P90D") else {}),
                       **({"offers": {"@type": "Offer", "price": str(p["price_inr"]), "priceCurrency": "INR", "category": "Paid", "availability": "https://schema.org/InStock", "url": url}} if p.get("price_inr") else {})})
     graph.append({"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": label, "item": abs_url(path)} for i, (path, label) in enumerate(crumbs(p))]})
@@ -1176,7 +1177,7 @@ def write_child_sitemaps():
         body = "\n".join(f"  <url><loc>{e(abs_url(p['path']))}</loc>{('<lastmod>' + str(p['date']) + '</lastmod>') if p.get('date') else ''}</url>" for p in nw)
         write("sitemap-new.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {ns}>\n{body}\n</urlset>\n')
         index.append("sitemap-new.xml")
-    for _fn, _pre in (("sitemap-tests.xml", "test-series/"), ("sitemap-career.xml", "career/")):
+    for _fn, _pre in (("sitemap-tests.xml", "test-series/"), ("sitemap-career.xml", "career/"), ("sitemap-courses.xml", "academy/courses/")):
         _tp = [p for p in PAGES if p["path"].startswith(_pre) and not str(p.get("robots", "")).startswith("noindex")]
         if _tp:
             body = "\n".join(f"  <url><loc>{e(abs_url(p['path']))}</loc>{('<lastmod>' + str(p['date']) + '</lastmod>') if p.get('date') else ''}</url>" for p in _tp)

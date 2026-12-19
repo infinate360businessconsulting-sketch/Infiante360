@@ -1,0 +1,585 @@
+category,topic,catalogue_courses,mean_rating,our_page
+Development,Python,96,4.59,
+Development,SQL,34,4.52,academy/courses/advanced-sql-training.html
+Generative AI,AI Agents & Agentic AI,32,4.51,academy/courses/agentic-ai-training.html
+Data Science,Microsoft Power BI,26,4.48,
+Development,Docker,24,4.59,
+Data Science,Tableau,22,4.6,
+Cloud Computing,Microsoft Azure,19,4.46,
+Cloud Computing,Amazon AWS,17,4.54,
+IT Operations,Microsoft Azure,15,4.49,
+Data Science,Data Analysis,14,4.54,
+IT Operations,Kubernetes,14,4.54,
+Data Science,SQL,12,4.62,academy/courses/advanced-sql-training.html
+IT Operations,SQL Server,12,4.44,academy/courses/advanced-sql-training.html
+Development,Kubernetes,11,4.56,
+Data Science,Apache Spark,11,4.58,academy/courses/apache-spark-pyspark-training.html
+IT Operations,AZ-900: Microsoft Azure Fundamentals,11,4.6,
+Generative AI,n8n,11,4.44,academy/courses/n8n-ai-workflow-automation-training.html
+Development,Apache Kafka,11,4.49,academy/courses/apache-kafka-training.html
+Development,Terraform,10,4.65,
+IT Operations,Snowflake,9,4.54,academy/courses/snowflake-data-engineering-training.html
+Cloud Computing,AZ-900: Microsoft Azure Fundamentals,9,4.48,
+Development,Azure DevOps,9,4.42,
+IT Operations,Terraform,9,4.54,
+IT Operations,Python,9,4.52,
+"Cloud Computing, IT Operations",AWS Certified Solutions Architect - Associate,8,4.65,
+IT Operations,SQL,8,4.53,academy/courses/advanced-sql-training.html
+"IT Operations, Cloud Computing",AWS Certified Solutions Architect - Associate,8,4.44,
+Data Science,Data Engineering,8,4.51,
+IT Operations,Amazon AWS,8,4.54,
+Design Tools,Adobe Photoshop,8,4.56,
+IT Operations,Docker,8,4.48,
+Cloud Computing,AWS Certified Cloud Practitioner,8,4.53,
+Design Tools,Adobe After Effects,8,4.45,
+Business Operations,Data Analysis,7,4.47,
+"Cloud Computing, IT Operations",AWS Certified Cloud Practitioner,7,4.64,
+IT Operations,T-SQL,7,4.5,academy/courses/advanced-sql-training.html
+Design Tools,Adobe Illustrator,7,4.64,
+Marketing,Google Analytics,7,4.47,
+"IT Operations, Cloud Computing",AZ-104: Microsoft Azure Administrator Associate,6,4.58,
+"IT Operations, Cloud Computing",AWS Certified Cloud Practitioner,6,4.57,
+Data Science,Python,6,4.57,
+"Development, Data Science",Apache Kafka,6,4.6,academy/courses/apache-kafka-training.html
+Development,Data Engineering,6,4.3,
+IT Operations,Microsoft Entra ID (Azure Active Directory),6,4.58,
+Development,SQL Server,6,4.53,academy/courses/advanced-sql-training.html
+IT Operations,AWS Certified AI Practitioner,6,4.57,
+IT Operations,Snowflake SnowPro Advanced: Architect,6,4.32,academy/courses/snowflake-data-engineering-training.html
+Design Tools,Adobe Premiere Pro,6,4.55,
+Cloud Computing,AWS Lambda,6,4.57,
+Data Science,Google BigQuery,6,4.47,
+IT Operations,Databricks Certified Data Engineer Associate,5,4.56,academy/courses/databricks-lakehouse-training.html
+Development,Python Scripting,5,4.46,
+IT Operations,Snowflake SnowPro Core Certification,5,4.6,academy/courses/snowflake-data-engineering-training.html
+Development,Oracle SQL,5,4.48,academy/courses/advanced-sql-training.html
+Generative AI,Model Context Protocol (MCP),5,4.54,academy/courses/agentic-ai-training.html
+Cybersecurity,AWS Certified Security - Specialty,5,4.58,
+Development,Snowflake,5,4.5,academy/courses/snowflake-data-engineering-training.html
+Development,Model Context Protocol (MCP),5,4.56,academy/courses/agentic-ai-training.html
+Development,Microsoft Azure,5,4.5,
+Business Operations,Microsoft Power BI,4,4.4,
+Data Science,Databricks,4,4.55,academy/courses/databricks-lakehouse-training.html
+Data Science,dbt (Data Build Tool),4,4.45,
+IT Operations,AI-900: Microsoft Azure AI Fundamentals,4,4.5,
+IT Operations,PL-300: Microsoft Power BI Data Analyst Associate,4,4.47,
+Data Science,Apache Airflow,4,4.45,
+Data Science,PySpark,4,4.38,academy/courses/apache-spark-pyspark-training.html
+IT Operations,Data Analysis,4,4.62,
+Development,Microsoft SQL,4,4.5,academy/courses/advanced-sql-training.html
+IT Operations,DP-203: Microsoft Azure Data Engineer Associate,4,4.47,
+Data Science,Business Analytics,4,4.38,
+Development,Azure Functions,4,4.45,
+Development,Certified Entry-Level Python Programmer (PCEP),4,4.58,
+Development,Amazon AWS,4,4.52,
+Cloud Computing,Data Engineering,4,4.45,
+IT Operations,DP-900: Microsoft Azure Data Fundamentals,4,4.53,
+Data Science,Data Analysis Expressions (DAX),4,4.53,
+Development,Azure Kubernetes Service (AKS),4,4.57,
+Design Tools,Adobe Lightroom,4,4.42,
+"Generative AI, Development",AI Agents & Agentic AI,3,4.43,academy/courses/agentic-ai-training.html
+IT Operations,AWS Certified Machine Learning Engineer - Associate,3,4.6,
+"IT Operations, Cloud Computing",AWS Certified DevOps Engineer - Professional,3,4.6,
+IT Operations,AWS Certified Advanced Networking - Specialty,3,4.57,
+Cloud Computing,Azure DevOps,3,4.53,
+Business Operations,Tableau,3,4.63,
+IT Operations,Data Engineering,3,4.57,
+"IT Operations, Cloud Computing",AWS Certified Machine Learning - Specialty,3,4.37,
+"Cloud Computing, IT Operations",AZ-305: Microsoft Azure Solutions Architect Expert,3,4.4,
+IT Operations,AZ-104: Microsoft Azure Administrator Associate,3,4.63,
+IT Operations,AZ-700: Microsoft Azure Network Engineer Associate,3,4.7,
+Development,Azure Data Factory,3,4.5,
+"Leadership & Management, Data Science",Business Analytics,3,4.47,
+Design Tools,"Motion Graphics, Adobe After Effects",3,4.67,
+Development,Python Network Programming,3,4.6,
+Cloud Computing,AZ-305: Microsoft Azure Solutions Architect Expert,3,4.6,
+Design Tools,"Video Editing, Adobe Premiere Pro",3,4.73,
+IT Operations,SQL Server Integration Services (SSIS),3,4.53,academy/courses/advanced-sql-training.html
+IT Operations,PySpark,3,4.5,academy/courses/apache-spark-pyspark-training.html
+IT Operations,Tableau Desktop Specialist,3,4.53,
+Design Tools,Adobe Firefly,3,4.6,
+"Data Science, Development",Apache Kafka,3,4.6,academy/courses/apache-kafka-training.html
+IT Operations,Data Analysis Expressions (DAX),3,4.3,
+Development,AWS Cloud Development Kit (CDK),3,4.7,
+IT Operations,AWS Certified Solutions Architect - Associate,3,4.57,
+Design Tools,Adobe InDesign,3,4.7,
+Cloud Computing,AWS Cloud Development Kit (CDK),3,4.43,
+"Cloud Computing, IT Operations",AI-900: Microsoft Azure AI Fundamentals,3,4.4,
+Development,"Python, Programming Fundamentals",3,4.53,
+Cloud Computing,Kubernetes,3,4.43,
+Cloud Computing,AWS CloudFormation,3,4.57,
+IT Operations,AWS Certified Cloud Practitioner,3,4.47,
+Personal Development,Dialectical Behavior Therapy (DBT),3,4.33,
+Cloud Computing,AWS Certified Developer - Associate,3,4.47,
+IT Operations,Azure Virtual Machines,3,4.43,
+IT Operations,Kubernetes and Cloud Native Associate (KCNA),3,4.47,
+"Cloud Computing, IT Operations",AZ-900: Microsoft Azure Fundamentals,2,4.5,
+IT Operations,Databricks,2,4.55,academy/courses/databricks-lakehouse-training.html
+Cloud Computing,AWS Certified Data Engineer - Associate,2,4.5,
+"Cloud Computing, IT Operations",AWS Certified Solutions Architect - Professional,2,4.65,
+Development,"SQL, MySQL",2,4.6,academy/courses/advanced-sql-training.html
+Cloud Computing,AI-900: Microsoft Azure AI Fundamentals,2,4.6,
+Cloud Computing,AZ-204: Microsoft Azure Developer Associate,2,4.5,
+"Cloud Computing, IT Operations",AWS Certified CloudOps Engineer - Associate,2,4.65,
+Cloud Computing,Google Cloud Professional Data Engineer,2,4.35,
+Cloud Computing,AI-102: Microsoft Azure AI Engineer Associate,2,4.4,
+"Cloud Computing, Cybersecurity",AZ-500: Microsoft Azure Security Engineer Associate,2,4.45,
+IT Operations,AI-102: Microsoft Azure AI Engineer Associate,2,4.4,
+Data Science,Azure Data Factory,2,4.5,
+"IT Operations, Cloud Computing",AWS Certified Developer - Associate,2,4.55,
+Data Science,Microsoft SQL,2,4.6,academy/courses/advanced-sql-training.html
+IT Operations,Databricks Certified Data Engineer Professional,2,4.6,academy/courses/databricks-lakehouse-training.html
+IT Operations,Azure Kubernetes Service (AKS),2,4.55,
+IT Operations,AWS Certified Solutions Architect - Professional,2,4.4,
+IT Operations,Microsoft Power BI,2,4.55,
+Cloud Computing,AWS Glue,2,4.5,
+"Productivity, Data Science",Microsoft Power BI,2,4.6,
+Generative AI,Databricks Certified Generative AI Engineer Associate,2,4.35,academy/courses/databricks-lakehouse-training.html
+Development,Adobe Experience Manager (AEM),2,4.6,
+IT Operations,AWS Lambda,2,4.5,
+Development,Certified Associate in Python Programming (PCAP),2,4.65,
+IT Operations,Azure Data Factory,2,4.2,
+IT Operations,AZ-140: Microsoft Azure Virtual Desktop Specialty,2,4.65,
+IT Operations,AWS Databases,2,4.35,
+"Cloud Computing, IT Operations",Amazon AWS,2,4.6,
+"Generative AI, Design Tools",Adobe Photoshop,2,4.6,
+Development,AI Agents & Agentic AI,2,4.45,academy/courses/agentic-ai-training.html
+"Cloud Computing, IT Operations",AWS Certified AI Practitioner,2,4.65,
+IT Operations,Azure Virtual Desktop,2,4.55,
+IT Operations,Azure DevOps,2,4.45,
+Development,AWS Lambda,2,4.55,
+Productivity,Microsoft Power BI,2,4.6,
+Cloud Computing,AZ-500: Microsoft Azure Security Engineer Associate,2,4.65,
+Data Science,Tableau Desktop Specialist,2,4.55,
+Data Science,SQL Server,2,4.35,academy/courses/advanced-sql-training.html
+Finance & Accounting,"Python, Algorithmic Trading",2,4.55,
+Cloud Computing,AWS Step Functions,2,4.45,
+IT Operations,HashiCorp Certified: Terraform Associate,2,4.75,
+IT Operations,AZ-305: Microsoft Azure Solutions Architect Expert,2,4.6,
+Cybersecurity,Terraform,2,4.5,
+IT Operations,Certified Kubernetes Administrator (CKA),2,4.5,
+"Generative AI, Design Tools",Adobe Firefly,2,4.45,
+IT Operations,Azure SQL Database,2,4.6,academy/courses/advanced-sql-training.html
+Generative AI,Data Analysis,2,4.35,
+Data Science,Exploratory Data Analysis,2,4.4,
+Development,SQL Server Reporting Services (SSRS),2,4.4,academy/courses/advanced-sql-training.html
+Development,AWS DevOps,2,4.7,
+IT Operations,DP-300: Microsoft Azure Database Administrator Associate,2,4.35,
+Cloud Computing,Snowflake,2,4.55,academy/courses/snowflake-data-engineering-training.html
+Marketing,Data Analysis,2,4.4,
+Cloud Computing,Terraform,2,4.6,
+Productivity,Adobe Acrobat,2,4.45,
+IT Operations,Azure Bicep,2,4.5,
+Development,Data Analysis,2,4.6,
+Cloud Computing,AWS Certified Solutions Architect - Associate,2,4.6,
+Generative AI,Agent2Agent Protocol (A2A),2,4.35,academy/courses/agentic-ai-training.html
+Cloud Computing,Python,2,4.45,
+Marketing,"Google Analytics, Google Analytics Reports",2,4.5,
+Project & Product Management,Data Analysis,2,4.25,
+Design Tools,Adobe Animate,2,4.25,
+"UX, Web & Mobile Design",Adobe XD,2,4.55,
+Cloud Computing,AWS Amplify,2,4.65,
+Development,Microsoft Power BI,2,4.65,
+"IT Operations, Data Science",Databricks Certified Data Engineer Associate,2,4.0,academy/courses/databricks-lakehouse-training.html
+Design Tools,Adobe Audition,2,4.5,
+Cloud Computing,Azure Bicep,2,4.05,
+Generative AI,OpenAI AgentKit,2,4.1,academy/courses/agentic-ai-training.html
+Marketing,Google Analytics Individual Qualification (IQ),2,4.45,
+Personal Development,Python,2,4.5,
+IT Operations,Adobe Experience Manager (AEM),2,4.35,
+"Cloud Computing, IT Operations","Amazon AWS, AWS Certified Cloud Practitioner",1,4.7,
+"Cloud Computing, IT Operations, Generative AI",AWS Certified AI Practitioner,1,4.7,
+Data Science,"Data Modeling, Microsoft Power BI",1,4.6,
+"Cloud Computing, IT Operations",AWS Certified Developer - Associate,1,4.7,
+"IT Operations, Cloud Computing","Certified Kubernetes Administrator (CKA), Kubernetes",1,4.7,
+Development,"Terraform, HashiCorp Certified: Terraform Associate",1,4.7,
+Data Science,"Python, Data Science, Machine Learning",1,4.6,
+IT Operations,"Data Engineering, Databricks Certified Data Engineer Associate",1,4.5,academy/courses/databricks-lakehouse-training.html
+Data Science,PL-300: Microsoft Power BI Data Analyst Associate,1,4.6,
+Productivity,"Data Analysis, Excel Formulas and Functions",1,4.7,
+"IT Operations, Cloud Computing",Certified Kubernetes Application Developer (CKAD),1,4.7,
+Data Science,Apache Kafka,1,4.6,academy/courses/apache-kafka-training.html
+"Development, Data Science","1Z0-149: Oracle Database PL/SQL Developer Certified Professional, PL/SQL",1,4.5,academy/courses/advanced-sql-training.html
+"IT Operations, Cloud Computing",AI-900: Microsoft Azure AI Fundamentals,1,4.6,
+"Data Science, Development",PL/SQL,1,4.5,academy/courses/advanced-sql-training.html
+"Generative AI, IT Operations",AI-102: Microsoft Azure AI Engineer Associate,1,4.7,
+Cloud Computing,"AWS Certified Cloud Practitioner, Amazon AWS",1,4.6,
+Cloud Computing,Azure Data Factory,1,4.7,
+Development,"1Z0-071: Oracle Database SQL Certified Associate, Oracle SQL",1,4.6,academy/courses/advanced-sql-training.html
+"IT Operations, Cloud Computing","AWS Certified Solutions Architect - Associate, Amazon AWS",1,4.6,
+"Generative AI, Data Science",AI Agents & Agentic AI,1,4.5,academy/courses/agentic-ai-training.html
+IT Operations,AZ-204: Microsoft Azure Developer Associate,1,4.5,
+Data Science,"Data Analysis, Pandas",1,4.7,
+"Cloud Computing, IT Operations","Microsoft Azure, AZ-104: Microsoft Azure Administrator Associate",1,4.4,
+"IT Operations, Cloud Computing",DP-700: Microsoft Fabric Data Engineer Associate,1,4.6,
+Generative AI,Agentforce,1,4.6,academy/courses/agentic-ai-training.html
+"Cybersecurity, Cloud Computing",AWS Certified Security - Specialty,1,4.7,
+IT Operations,AWS Certified Data Engineer - Associate,1,4.7,
+Data Science,"Microsoft Power BI, Data Analysis Expressions (DAX)",1,4.6,
+"Generative AI, Development",Model Context Protocol (MCP),1,4.7,academy/courses/agentic-ai-training.html
+"Cloud Computing, IT Operations","Kubernetes, Certified Kubernetes Administrator (CKA)",1,4.7,
+"Business Operations, Productivity","Data Analysis, Microsoft Excel",1,4.6,
+"Development, Workplace & Human Resources",Python,1,4.7,
+Development,"Kubernetes, Docker",1,4.7,
+Development,"Certified Entry-Level Python Programmer (PCEP), Python",1,4.6,
+Development,"PostgreSQL, SQL",1,4.6,academy/courses/advanced-sql-training.html
+Productivity,Databricks,1,4.5,academy/courses/databricks-lakehouse-training.html
+IT Operations,Oracle SQL,1,4.7,academy/courses/advanced-sql-training.html
+Data Science,"Data Science, Business Analytics, Statistics",1,4.5,
+Development,"Python, Flask, REST API",1,4.6,
+"Development, Data Science",Snowflake,1,4.6,academy/courses/snowflake-data-engineering-training.html
+Data Science,DP-100: Microsoft Azure Data Scientist Associate,1,4.3,
+"Cloud Computing, IT Operations","Amazon AWS, AWS Certified Solutions Architect - Associate, AWS Certified Developer - Associate, AWS Certified SysOps Administrator - Associate",1,4.6,
+Development,"MySQL, SQL",1,4.5,academy/courses/advanced-sql-training.html
+IT Operations,1Z0-149: Oracle Database PL/SQL Developer Certified Professional,1,4.5,academy/courses/advanced-sql-training.html
+Data Science,"Python, Data Science",1,4.5,
+Cloud Computing,Microsoft Entra ID (Azure Active Directory),1,4.7,
+Productivity,Kubernetes,1,4.5,
+"Cloud Computing, IT Operations","Amazon AWS, AWS Certified Developer - Associate",1,4.3,
+Cybersecurity,"Certified Kubernetes Security Specialist (CKS), Kubernetes",1,4.6,
+"IT Operations, Cloud Computing",DP-900: Microsoft Azure Data Fundamentals,1,4.6,
+Cloud Computing,DP-900: Microsoft Azure Data Fundamentals,1,4.6,
+"Data Science, Leadership & Management",Business Analytics,1,4.5,
+IT Operations,Google BigQuery,1,4.4,
+"IT Operations, Cloud Computing",AWS Certified Solutions Architect - Professional,1,4.8,
+Development,"Django, Python",1,4.5,
+Data Science,"Python, Big Data, Apache Spark",1,4.5,academy/courses/apache-spark-pyspark-training.html
+Cybersecurity,Python,1,4.5,
+"Cloud Computing, Data Science",AWS Certified AI Practitioner,1,4.8,
+"IT Operations, Cloud Computing",DP-300: Microsoft Azure Database Administrator Associate,1,4.5,
+"Development, Generative AI",Model Context Protocol (MCP),1,4.4,academy/courses/agentic-ai-training.html
+Development,"Microsoft SQL, Oracle SQL, SQL, SQL Server",1,4.6,academy/courses/advanced-sql-training.html
+IT Operations,"Microsoft Azure, AZ-900: Microsoft Azure Fundamentals",1,4.5,
+IT Operations,Docker​ Certified​ Associate (DCA),1,4.6,
+"Data Science, IT Operations",Azure Synapse Analytics,1,4.6,
+"Data Science, Development","SQL, PostgreSQL",1,4.7,academy/courses/advanced-sql-training.html
+"IT Operations, Cloud Computing",AZ-305: Microsoft Azure Solutions Architect Expert,1,4.7,
+"Cloud Computing, IT Operations","AZ-900: Microsoft Azure Fundamentals, Microsoft Azure",1,4.6,
+Development,"Python, Software Testing",1,4.5,
+"Development, Cloud Computing",Terraform,1,4.6,
+Finance & Accounting,Microsoft Power BI,1,4.4,
+Data Science,"Big Data, Apache Spark, Scala",1,4.5,academy/courses/apache-spark-pyspark-training.html
+IT Operations,AZ-500: Microsoft Azure Security Engineer Associate,1,4.7,
+Cloud Computing,DP-700: Microsoft Fabric Data Engineer Associate,1,4.5,
+Data Science,"Apache Spark, Databricks",1,4.5,academy/courses/apache-spark-pyspark-training.html
+Finance & Accounting,Amazon AWS,1,4.7,
+Data Science,"Tableau Desktop Specialist, Tableau, Tableau Certified Data Analyst",1,4.6,
+Data Science,"Python, Data Analysis, Microsoft Excel, Microsoft Power BI",1,4.6,
+Data Science,"Google Looker Studio (Data Studio), Data Analysis",1,4.7,
+IT Operations,"AZ-104: Microsoft Azure Administrator Associate, Microsoft Azure",1,4.4,
+IT Operations,"Cloudera Certified Associate (CCA) Spark and Hadoop Developer, Apache Hadoop, Apache Spark",1,4.5,academy/courses/apache-spark-pyspark-training.html
+"Data Science, Development",Snowflake,1,4.4,academy/courses/snowflake-data-engineering-training.html
+IT Operations,"Apache Hadoop, Cloudera Certified Associate (CCA) Spark and Hadoop Developer",1,4.6,academy/courses/apache-spark-pyspark-training.html
+Development,1Z0-071: Oracle Database SQL Certified Associate,1,4.5,academy/courses/advanced-sql-training.html
+IT Operations,"AZ-305: Microsoft Azure Solutions Architect Expert, Microsoft Azure",1,4.4,
+"IT Operations, Cloud Computing","AZ-303: Microsoft Azure Solutions Architect Expert (Retired Exam), Microsoft Azure",1,4.6,
+"IT Operations, Cloud Computing",AWS Certified CloudOps Engineer - Associate,1,4.5,
+IT Operations,DP-100: Microsoft Azure Data Scientist Associate,1,4.3,
+"Business Operations, Data Science","Python, Supply Chain Analytics",1,4.4,
+"Development, IT Operations",dbt (Data Build Tool),1,4.7,
+IT Operations,"Database Management Systems (DBMS), SQL Server",1,4.7,academy/courses/advanced-sql-training.html
+Development,"Python, FastAPI",1,4.5,
+"Cloud Computing, IT Operations",Kubernetes,1,4.6,
+Leadership & Management,Data Analysis,1,4.4,
+Cybersecurity,AZ-500: Microsoft Azure Security Engineer Associate,1,4.5,
+Development,"SQL, Unix",1,4.6,academy/courses/advanced-sql-training.html
+"Development, Data Science","Python, Data Structures, Algorithms",1,4.5,
+"Cloud Computing, IT Operations",Azure IoT,1,4.4,
+Cloud Computing,AZ-700: Microsoft Azure Network Engineer Associate,1,4.7,
+Cloud Computing,"AWS CloudFormation, YAML",1,4.7,
+Cloud Computing,HashiCorp Certified: Terraform Associate,1,4.4,
+Cloud Computing,"Microsoft Azure, API",1,4.5,
+"Cloud Computing, IT Operations",AWS Certified Advanced Networking - Specialty,1,4.7,
+"Business Operations, Productivity","Microsoft Excel, Data Analysis",1,4.5,
+Data Science,"Python, Machine Learning",1,4.3,
+Development,"Oracle SQL, 1Z0-071: Oracle Database SQL Certified Associate",1,4.5,academy/courses/advanced-sql-training.html
+Data Science,"SQL Server Analysis Services (SSAS), SQL Server Reporting Services (SSRS), SQL Server Integration Services (SSIS)",1,4.5,academy/courses/advanced-sql-training.html
+"Productivity, Data Science","Microsoft Excel, Microsoft Power BI",1,4.5,
+IT Operations,Databricks Certified Associate Developer for Apache Spark,1,4.3,academy/courses/apache-spark-pyspark-training.html
+"IT Operations, Cloud Computing",Snowflake,1,4.4,academy/courses/snowflake-data-engineering-training.html
+Business Operations,Business Analytics,1,4.5,
+IT Operations,Certified Kubernetes Application Developer (CKAD),1,4.6,
+Development,AWS Databases,1,4.6,
+Development,"Machine Learning, Python",1,4.5,
+"Development, Data Science",Data Analysis,1,4.4,
+Data Science,"Python, Financial Analysis",1,4.6,
+Cloud Computing,Azure Synapse Analytics,1,4.6,
+IT Operations,"Jenkins, AWS DevOps",1,4.3,
+Workplace & Human Resources,Oracle SQL,1,4.4,academy/courses/advanced-sql-training.html
+Development,"Pandas, Python",1,4.5,
+Development,"Kubernetes, DevOps",1,4.6,
+Productivity,"Automation, Microsoft Excel, Python",1,4.4,
+"Development, Data Science","SQL, PostgreSQL",1,4.6,academy/courses/advanced-sql-training.html
+"Generative AI, Development, IT Operations",AI Agents & Agentic AI,1,4.6,academy/courses/agentic-ai-training.html
+"Workplace & Human Resources, Development",Kubernetes,1,4.8,
+Cloud Computing,"Azure Logic Apps, Microsoft Azure",1,4.4,
+Language Learning,SQL,1,4.7,academy/courses/advanced-sql-training.html
+Finance & Accounting,"Data Analysis, Microsoft Excel",1,4.5,
+Generative AI,Google Agent Development Kit (ADK),1,4.2,academy/courses/agentic-ai-training.html
+Cloud Computing,"Amazon AWS, Cloud Computing",1,4.6,
+Development,dbt (Data Build Tool),1,4.4,
+"IT Operations, Data Science",Tableau Certified Data Analyst,1,4.6,
+Development,"Test-Driven Development (TDD), Python, Django, Docker",1,4.6,
+Finance & Accounting,"Financial Trading, Python",1,4.3,
+"Cybersecurity, IT Operations",AZ-500: Microsoft Azure Security Engineer Associate,1,4.5,
+Finance & Accounting,"Quantitative Finance, Algorithmic Trading, Python",1,4.6,
+Data Science,Snowflake,1,4.3,academy/courses/snowflake-data-engineering-training.html
+Data Science,"Data Analysis, Business Analysis, Microsoft Excel, Data Wrangling",1,4.6,
+"Cloud Computing, IT Operations",AZ-303: Microsoft Azure Solutions Architect Expert (Retired Exam),1,4.4,
+IT Operations,"SQL Server Reporting Services (SSRS), Microsoft SQL",1,4.7,academy/courses/advanced-sql-training.html
+"UX, Web & Mobile Design, Design Tools","User Experience (UX) Design, Adobe XD, User Interface Design",1,4.7,
+"Sales & Customer Service, Generative AI",Agentforce,1,4.7,academy/courses/agentic-ai-training.html
+"Development, Generative AI",AI Agents & Agentic AI,1,4.5,academy/courses/agentic-ai-training.html
+"Cloud Computing, Data Science, IT Operations",Google Cloud Professional Data Engineer,1,4.4,
+"Cloud Computing, IT Operations",Certified Kubernetes Administrator (CKA),1,4.6,
+"Data Science, Finance & Accounting","Microsoft Excel, Data Analysis",1,4.6,
+Cloud Computing,AWS CodePipeline,1,4.8,
+IT Operations,"Kubernetes, Microservices, Azure Kubernetes Service (AKS), Azure DevOps",1,4.2,
+Cloud Computing,"Azure Data Factory, Data Engineering",1,4.3,
+Productivity,Python,1,4.6,
+Design Tools,"Adobe Illustrator, Adobe Photoshop, Adobe XD",1,4.4,
+Data Science,"Business Analytics, IIBA Certification in Business Data Analytics (IIBA-CBDA)",1,4.8,
+Productivity,"Power Pivot, Microsoft Excel, Data Analysis",1,4.7,
+"Data Science, IT Operations",Tableau,1,4.7,
+IT Operations,"DP-900: Microsoft Azure Data Fundamentals, Microsoft Azure",1,4.6,
+Cloud Computing,AWS Security Services,1,4.5,
+IT Operations,Business Analytics,1,4.5,
+Cloud Computing,DP-420: Microsoft Azure Cosmos DB Developer Specialty,1,4.6,
+Cloud Computing,"SQL, Google BigQuery",1,4.4,academy/courses/advanced-sql-training.html
+Development,"Selenium WebDriver, Python",1,4.6,
+Development,"Back End Web Development, Python",1,4.4,
+Data Science,"Google BigQuery, Business Intelligence (BI), SQL, Google Looker Studio (Data Studio)",1,4.2,academy/courses/advanced-sql-training.html
+Data Science,"R (programming language), Data Analysis",1,4.6,
+Data Science,"Python, Retail Business",1,4.1,
+Workplace & Human Resources,Apache Kafka,1,4.4,academy/courses/apache-kafka-training.html
+Data Science,"Business Analytics, Statistics",1,4.5,
+"Development, Cloud Computing",Azure DevOps,1,4.7,
+"Cybersecurity, Cloud Computing","AWS Security Services, DevSecOps",1,4.6,
+Generative AI,"Prompt Engineering, Data Analysis, ChatGPT",1,4.6,
+Development,PL/SQL,1,4.3,academy/courses/advanced-sql-training.html
+"Development, Data Science","DynamoDB, Amazon AWS",1,4.7,
+Design Tools,"Adobe Illustrator, Graphic Design",1,4.6,
+Cloud Computing,AWS Certified Data Analytics - Specialty (Retired),1,4.1,
+Productivity,"Microsoft Excel, Data Analysis, Data Preprocessing",1,4.5,
+IT Operations,"HashiCorp Certified: Terraform Associate, Terraform",1,4.8,
+Development,Python GUI,1,4.4,
+"Generative AI, IT Operations",Microsoft Azure,1,4.5,
+Data Science,"Docker, Data Science",1,4.6,
+Cloud Computing,"Amazon AWS, AWS Lambda",1,4.5,
+IT Operations,AWS Certified Database - Specialty (Retired),1,4.6,
+"Data Science, Productivity",Data Analysis Expressions (DAX),1,4.8,
+Data Science,Tableau Server Administration,1,4.1,
+IT Operations,"Kubernetes, Certified Kubernetes Administrator (CKA)",1,4.2,
+"Data Science, Workplace & Human Resources",Microsoft Power BI,1,4.4,
+Development,"Kubernetes, Amazon EKS",1,4.5,
+"Development, IT Operations",Kubernetes,1,4.5,
+Cloud Computing,"Azure DevOps, DevSecOps",1,4.6,
+IT Operations,Azure PowerShell,1,4.6,
+Cloud Computing,"Amazon AWS, Application Performance Management",1,3.9,
+"Cybersecurity, Cloud Computing",AZ-500: Microsoft Azure Security Engineer Associate,1,4.5,
+Workplace & Human Resources,Business Analytics,1,4.3,
+"IT Operations, Development","Python, API Testing",1,4.6,
+Development,"Unix, SQL",1,4.5,academy/courses/advanced-sql-training.html
+Data Science,Databricks Certified Data Engineer Associate,1,4.5,academy/courses/databricks-lakehouse-training.html
+"Business Operations, Project & Product Management",Data Analysis,1,4.6,
+Data Science,"Python, Deep Learning, Neural Networks",1,4.6,
+Design Tools,"Adobe After Effects, Data Visualization, Motion Graphics",1,4.7,
+Development,"Python, Data Analysis, Data Visualization",1,4.2,
+"Leadership & Management, Data Science",Data Analysis,1,4.5,
+Data Science,"Data Analysis, Data Visualization, Google Looker Studio (Data Studio)",1,4.5,
+"Cloud Computing, Generative AI",AI Agents & Agentic AI,1,4.6,academy/courses/agentic-ai-training.html
+IT Operations,AWS Certified Machine Learning - Specialty,1,4.3,
+Development,"Python, pytest",1,4.5,
+Cloud Computing,"Azure DevOps, Azure Bicep",1,4.3,
+Development,Apache Airflow,1,4.7,
+Data Science,"Apache Spark, Databricks Certified Associate Developer for Apache Spark",1,4.4,academy/courses/apache-spark-pyspark-training.html
+Development,"DynamoDB, NoSQL, Data Modeling, AWS Databases",1,4.5,academy/courses/advanced-sql-training.html
+Leadership & Management,"Data Analysis, Business Strategy",1,4.6,
+Cloud Computing,Azure Storage,1,4.5,
+Development,Certified Kubernetes Application Developer (CKAD),1,4.7,
+"Cloud Computing, Development",Microsoft Azure,1,4.5,
+"Data Science, Development",SQL Server Analysis Services (SSAS),1,4.6,academy/courses/advanced-sql-training.html
+IT Operations,SQL Server Reporting Services (SSRS),1,4.6,academy/courses/advanced-sql-training.html
+"Development, Data Science","SQL Server, Data Warehouse",1,4.6,academy/courses/advanced-sql-training.html
+Data Science,"Machine Learning, Python",1,4.4,
+Productivity,Docker,1,4.7,
+Data Science,"Scala, Machine Learning, Apache Spark",1,4.5,academy/courses/apache-spark-pyspark-training.html
+IT Operations,"Cloud Computing, Microsoft Azure",1,4.5,
+IT Operations,"Database Programming, T-SQL",1,4.6,academy/courses/advanced-sql-training.html
+Data Science,AI Agents & Agentic AI,1,4.5,academy/courses/agentic-ai-training.html
+Productivity,"Microsoft Excel, Python",1,4.6,
+"IT Operations, Cloud Computing",Kubernetes and Cloud Native Associate (KCNA),1,4.4,
+Development,AWS CodePipeline,1,4.6,
+"Cloud Computing, IT Operations",AZ-104: Microsoft Azure Administrator Associate,1,4.7,
+Cloud Computing,"Boto, AWS Lambda",1,4.2,
+IT Operations,1Z0-171: Oracle Database 23ai SQL Associate,1,4.6,academy/courses/advanced-sql-training.html
+Development,"SQL, MariaDB",1,4.2,academy/courses/advanced-sql-training.html
+IT Operations,"Docker, DevOps",1,4.4,
+IT Operations,"SQL Server, T-SQL",1,4.6,academy/courses/advanced-sql-training.html
+"IT Operations, Cloud Computing",Amazon AWS,1,4.5,
+Data Science,"SQL, Data Analysis",1,4.4,academy/courses/advanced-sql-training.html
+Productivity,SQL,1,4.8,academy/courses/advanced-sql-training.html
+Cloud Computing,AI Agents & Agentic AI,1,4.6,academy/courses/agentic-ai-training.html
+"Data Science, Development",Data Engineering,1,4.5,
+IT Operations,MicroPython,1,4.5,
+Development,SQL Server Analysis Services (SSAS),1,4.7,academy/courses/advanced-sql-training.html
+"Cloud Computing, Development",AWS Lambda,1,4.6,
+Cybersecurity,SQL Injection,1,4.7,academy/courses/advanced-sql-training.html
+"Generative AI, Development",Certified Professional in Python Programming (PCPP),1,4.5,
+Data Science,"Business Intelligence (BI), SQL Server Reporting Services (SSRS)",1,4.2,academy/courses/advanced-sql-training.html
+Cloud Computing,Adobe Captivate,1,4.7,
+"Generative AI, Development",n8n,1,4.2,academy/courses/n8n-ai-workflow-automation-training.html
+Development,"Data Analysis, MySQL, PostgreSQL, SQL",1,4.4,academy/courses/advanced-sql-training.html
+"Development, IT Operations",SQL Server,1,4.5,academy/courses/advanced-sql-training.html
+Data Science,"Data Preprocessing, Tableau",1,4.5,
+IT Operations,"Microsoft Azure, Microsoft Applied Skills Credential",1,4.3,
+Design Tools,"2D Animation, Adobe After Effects, Animation, Motion Graphics",1,4.5,
+IT Operations,"Terraform, Google Cloud",1,4.2,
+Data Science,"SQL, Google BigQuery",1,4.1,academy/courses/advanced-sql-training.html
+Cloud Computing,AWS Certified SAP on AWS - Specialty (Retired),1,4.5,
+"Generative AI, Business Operations",Data Analysis,1,4.6,
+"Data Science, Development",Data Analysis,1,4.5,
+Design Tools,Python,1,4.4,
+Cloud Computing,AWS Databases,1,4.4,
+"Cloud Computing, Cybersecurity",Amazon AWS,1,4.6,
+Data Science,"Statistical Modeling, R (programming language), Data Analysis",1,4.3,
+Generative AI,SQL,1,4.5,academy/courses/advanced-sql-training.html
+Development,Python Game Development,1,4.4,
+"Development, Data Science","Data Science, SQL, Database Design",1,4.6,academy/courses/advanced-sql-training.html
+Data Science,"Artificial Intelligence (AI), PySpark",1,4.3,academy/courses/apache-spark-pyspark-training.html
+Generative AI,Microsoft Power BI,1,4.7,
+Development,"SQL, Oracle SQL",1,4.4,academy/courses/advanced-sql-training.html
+IT Operations,"Microsoft Applied Skills Credential, Microsoft Azure",1,4.7,
+"Development, IT Operations",Microsoft SQL,1,4.3,academy/courses/advanced-sql-training.html
+Development,AWS CloudFormation,1,4.6,
+Marketing,"Google Analytics, Google Analytics Individual Qualification (IQ)",1,4.3,
+Business Operations,"Python, Supply Chain",1,4.2,
+Data Science,"Python, Keras, Deep Learning",1,4.6,
+"Data Science, Design Tools",Adobe Lightroom,1,4.7,
+"UX, Web & Mobile Design",Adobe InDesign,1,4.6,
+Development,"Python, HTTP",1,4.4,
+"Cloud Computing, IT Operations",AWS Certified Machine Learning - Specialty,1,4.4,
+Design Tools,"Adobe Lightroom, Image Editing",1,4.5,
+IT Operations,Apache Kafka,1,4.5,academy/courses/apache-kafka-training.html
+IT Operations,"SQL Server Reporting Services (SSRS), SQL Server",1,4.3,academy/courses/advanced-sql-training.html
+Data Science,"Data Science, Data Analysis, Python",1,4.4,
+IT Operations,"SQL Server, Integration Services",1,4.5,academy/courses/advanced-sql-training.html
+"Development, Cloud Computing",Amazon AWS,1,4.4,
+"Cloud Computing, IT Operations",AZ-140: Microsoft Azure Virtual Desktop Specialty,1,4.3,
+Data Science,"Tableau Certified Data Analyst, Tableau",1,4.4,
+IT Operations,Python Scripting,1,4.4,
+Development,Docker Swarm,1,4.7,
+Cloud Computing,AZ-104: Microsoft Azure Administrator Associate,1,4.6,
+"IT Operations, Cloud Computing",Microsoft Azure,1,4.5,
+"Design Tools, Generative AI",Adobe Firefly,1,4.7,
+"UX, Web & Mobile Design",Adobe Express (Spark),1,4.5,academy/courses/apache-spark-pyspark-training.html
+Data Science,Microsoft Azure,1,4.4,
+Cloud Computing,Azure Functions,1,4.1,
+Design Tools,Adobe Captivate,1,4.4,
+Business Operations,Microsoft Entra ID (Azure Active Directory),1,4.6,
+Data Science,"Excel Charts, Python Scripting",1,4.5,
+IT Operations,"Apache Kafka, Data Engineering",1,4.3,academy/courses/apache-kafka-training.html
+Personal Development,"Python, Programming Fundamentals",1,4.5,
+Development,"Python, Containerization (software)",1,4.4,
+IT Operations,Tableau,1,4.5,
+"Cloud Computing, Data Science","Google Cloud Professional Data Engineer, Google Cloud",1,4.5,
+Data Science,"Data Analysis, Excel Analytics",1,4.5,
+Data Science,"Regression Analysis, Data Analysis",1,4.7,
+IT Operations,Azure Advisor,1,4.6,
+"IT Operations, Development",Data Analysis Expressions (DAX),1,4.4,
+Data Science,"Logistic Regression, Machine Learning, Python, Regression Analysis",1,4.4,
+"Cloud Computing, Development",Amazon AWS,1,4.6,
+Data Science,"Python, Biostatistics",1,4.4,
+Data Science,"Tableau, Data Visualization",1,4.6,
+"Development, Cloud Computing",Microsoft Azure,1,4.5,
+Data Science,"Data Analysis, SAS",1,4.3,
+IT Operations,Adobe Acrobat,1,4.4,
+"IT Operations, Development",Apache Spark,1,4.6,academy/courses/apache-spark-pyspark-training.html
+Cloud Computing,Azure Machine Learning,1,4.3,
+IT Operations,Azure Subscription,1,4.5,
+Personal Development,Adobe Photoshop,1,4.6,
+Cloud Computing,Apache Kafka,1,4.7,academy/courses/apache-kafka-training.html
+Development,Microsoft Entra ID (Azure Active Directory),1,4.3,
+Productivity,"Business Analytics, Business Case",1,4.5,
+"Development, Data Science",SQL Server,1,4.5,academy/courses/advanced-sql-training.html
+Data Science,"Apache Spark, Java",1,4.3,academy/courses/apache-spark-pyspark-training.html
+Development,T-SQL,1,4.5,academy/courses/advanced-sql-training.html
+Development,"Azure Logic Apps, Microsoft Power Automate",1,4.4,
+IT Operations,Databricks Certified Data Analyst Associate,1,4.5,academy/courses/databricks-lakehouse-training.html
+Cybersecurity,Microsoft Azure,1,4.8,
+Development,"Python, Ableton Live",1,4.6,
+Design Tools,"Adobe Photoshop, Graphic Design",1,4.7,
+Development,AWS Amplify,1,4.3,
+Cloud Computing,Azure AI Services,1,4.6,
+IT Operations,"Amazon RDS, SQL Server",1,4.1,academy/courses/advanced-sql-training.html
+IT Operations,AWS CloudFormation,1,4.7,
+"Business Operations, Data Science",Data Analysis,1,4.4,
+"Data Science, Cloud Computing",Amazon AWS,1,4.3,
+Development,"Python, Technical Analysis (finance)",1,4.3,
+Cybersecurity,Python Hacking,1,4.6,
+Development,"Docker, Node.Js",1,4.6,
+Design Tools,"Vector Graphics, Adobe Illustrator",1,4.7,
+Business Operations,"Data Analysis, IBM SPSS Statistics",1,4.5,
+Development,"Python, Regular Expressions",1,4.5,
+Development,"SQL, SAP Business One",1,4.6,academy/courses/advanced-sql-training.html
+Cloud Computing,Azure Virtual Desktop,1,4.6,
+Development,"Python, Python Scripting",1,4.7,
+Design Tools,"Infographics Design, Adobe After Effects",1,4.5,
+Data Science,"Finance Fundamentals, Python",1,4.9,
+"UX, Web & Mobile Design, Design Tools","Adobe Photoshop, Web Design",1,4.6,
+Design Tools,Adobe Fresco,1,4.5,
+Design Tools,Adobe Character Animator,1,4.6,
+Design Tools,"3D Animation, Adobe After Effects",1,4.7,
+Development,"Data Analysis, SQL",1,4.5,academy/courses/advanced-sql-training.html
+Data Science,"Supply Chain Analytics, Python",1,4.3,
+Workplace & Human Resources,Dialectical Behavior Therapy (DBT),1,4.4,
+Data Science,"Power Pivot, SQL Server Analysis Services (SSAS)",1,4.3,academy/courses/advanced-sql-training.html
+IT Operations,"Django, Python",1,4.9,
+Development,Adobe Commerce (Magento),1,4.4,academy/courses/agentic-ai-training.html
+Cybersecurity,AWS Certified Advanced Networking - Specialty,1,4.6,
+Generative AI,Adobe Photoshop,1,4.6,
+Finance & Accounting,Python,1,4.5,
+Data Science,"Face Detection, Python",1,4.4,
+Development,"MySQL, Docker",1,4.5,academy/courses/advanced-sql-training.html
+"UX, Web & Mobile Design","Web Design, Adobe Photoshop",1,4.4,
+Development,"Shiny, Python",1,4.2,
+"Design Tools, UX, Web & Mobile Design",Adobe Animate,1,4.5,
+Design Tools,"Adobe After Effects, Motion Graphics",1,4.5,
+Data Science,"Data Analysis, IBM SPSS Statistics",1,4.6,
+Generative AI,Adobe Firefly,1,4.4,
+"Data Science, Generative AI",Data Analysis,1,4.6,
+Design Tools,"Kinetic Typography, Adobe After Effects",1,4.6,
+Generative AI,Adobe After Effects,1,4.6,
+Data Science,"Data Analysis, Logistic Regression, Minitab",1,4.5,
+IT Operations,Azure Functions,1,4.7,
+Design Tools,"Adobe Premiere Pro, Video Editing",1,4.2,
+Marketing,Python,1,4.3,
+Data Science,"MLOps, Docker",1,4.2,
+IT Operations,Certified Entry-Level Python Programmer (PCEP),1,4.9,
+"Generative AI, IT Operations",Databricks Certified Data Engineer Associate,1,4.6,academy/courses/databricks-lakehouse-training.html
+IT Operations,Snowflake SnowPro Advanced: Data Engineer,1,3.2,academy/courses/snowflake-data-engineering-training.html
+Business Operations,PL-300: Microsoft Power BI Data Analyst Associate,1,4.8,
+IT Operations,Databricks Certified Generative AI Engineer Associate,1,4.1,academy/courses/databricks-lakehouse-training.html
+"IT Operations, Cloud Computing",AWS Certified Machine Learning Engineer - Associate,1,4.4,
+"IT Operations, Cloud Computing",AWS Certified AI Practitioner,1,4.6,
+"Cloud Computing, IT Operations",AWS Certified Machine Learning Engineer - Associate,1,4.4,
+"IT Operations, Cloud Computing",AZ-140: Microsoft Azure Virtual Desktop Specialty,1,3.7,
+"IT Operations, Cloud Computing",AWS Certified Data Engineer - Associate,1,4.3,
+"Cloud Computing, IT Operations",DP-900: Microsoft Azure Data Fundamentals,1,4.4,
+"IT Operations, Data Science",AWS Certified Data Engineer - Associate,1,4.3,
+"Data Science, IT Operations",Databricks Certified Data Analyst Associate,1,4.5,academy/courses/databricks-lakehouse-training.html
+IT Operations,Databricks Certified Machine Learning Associate,1,4.5,academy/courses/databricks-lakehouse-training.html
+"IT Operations, Cloud Computing",AZ-700: Microsoft Azure Network Engineer Associate,1,4.3,
+"IT Operations, Cloud Computing",AZ-500: Microsoft Azure Security Engineer Associate,1,4.4,
+IT Operations,Salesforce Certified Tableau CRM and Einstein Discovery Consultant,1,4.5,
+IT Operations,AWS Certified DevOps Engineer - Professional,1,4.0,
+IT Operations,Certified Professional in Python Programming (PCPP),1,4.4,
+"Cloud Computing, IT Operations",Google Cloud Professional Data Engineer,1,4.6,
+Data Science,Databricks Certified Associate Developer for Apache Spark,1,4.3,academy/courses/apache-spark-pyspark-training.html
+Cloud Computing,AWS Certified CloudOps Engineer - Associate,1,4.6,
+IT Operations,Tableau Server Certified Associate,1,4.5,
+"Data Science, IT Operations",Snowflake SnowPro Core Certification,1,4.4,academy/courses/snowflake-data-engineering-training.html
+Development,DP-900: Microsoft Azure Data Fundamentals,1,4.5,
+IT Operations,1Z0-071: Oracle Database SQL Certified Associate,1,4.2,academy/courses/advanced-sql-training.html
+"Cloud Computing, IT Operations",Snowflake,1,4.4,academy/courses/snowflake-data-engineering-training.html
+"IT Operations, Cloud Computing",AZ-900: Microsoft Azure Fundamentals,1,4.5,

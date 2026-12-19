@@ -15,4 +15,6 @@ NEW_PATHS = [
     # test series and career tools, 30 Nov 2026
     "test-series/index.html", "test-series/exams.html", "career/assessment.html", "career/free-mentoring-session.html", "career/job-roles.html",
     "ask/index.html", "career-roles/index.html",
+    # courses, product engineering and prototyping, 19 Dec 2026
+    *__import__("content_courses2").NEW_COURSE_PATHS,
 ]
