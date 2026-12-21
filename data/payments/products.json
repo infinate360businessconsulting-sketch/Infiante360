@@ -1,0 +1,9 @@
+{
+ "note": "Server-side price list for Cashfree orders. Only prices already published on the site (stated by the owner) are listed. A product without an amount cannot be paid online. Amounts are in INR.",
+ "products": [
+  {"id": "career-accelerator", "name": "Adobe MarTech + Agentic AI Career Accelerator", "amount_inr": 70000, "page": "training/index.html"},
+  {"id": "aep-foundation-advanced", "name": "Adobe AEP, Journey Optimizer & CJA: Foundation + Advanced Architecture", "amount_inr": 70000, "page": "academy/programs/aep-ajo-cja-foundation-advanced.html"},
+  {"id": "cxo-hive", "name": "CXO Hive: Executive MarTech & AI Leadership Program", "amount_inr": 150000, "page": "academy/programs/executive-architecture-leadership.html"},
+  {"id": "live-customised-program", "name": "Live Customised MarTech Program", "amount_inr": 100000, "page": "academy/programs/live-customised-program.html"}
+ ]
+}

@@ -65,6 +65,7 @@ from content_testseries import TESTSERIES_ALL  # noqa: E402
 from content_exams import EXAMS_ALL  # noqa: E402
 from content_courses2 import COURSES2_ALL  # noqa: E402
 from content_courses3 import COURSES3_ALL  # noqa: E402
+from content_payments import PAY_ALL, attach as attach_payments  # noqa: E402
 from content_aeprank import AEPRANK_ALL, enhance_pages  # noqa: E402
 from content_aeprank2 import AEPRANK2_ALL  # noqa: E402
 from content_aeprank3 import AEPRANK3_ALL  # noqa: E402
@@ -104,7 +105,7 @@ if GTM_ID and not re.fullmatch(r"GTM-[A-Z0-9]{4,10}", GTM_ID):
     sys.exit(f"Invalid GTM container ID: {GTM_ID!r}")
 TESTIMONIALS = [t for t in _load("testimonials.json").get("items", []) if t.get("verified") and t.get("consent")]
 
-PAGES = [HOME] + SERVICES + AEP_PAGES + CORE[1:] + MORE + CORP + ACADEMY + EVENTS + CASE_PAGES + KB_PAGES + GROWTH_PAGES + TOPIC_INDEX + INSIGHTS_PAGES + PAGES_CXO + PAGES_CAMPAIGN + PAGES_DEMO + PAGES_SME + PAGES_ENTDEMO + PAGES_LMS + QA_PAGES + PRESS_PAGES + EXPAND_PAGES + STACK_PAGES + INDUSTRY_ALL + PLAN_ALL + QUIZ_ALL + BRO_ALL + PROG_ALL + WEBINAR_ALL + LINKS_ALL + CATALOGUE_ALL + BATCHES_ALL + PRACTICE_ALL + LABS_ALL + MEETUP_ALL + PRACTICES_ALL + PRICING_ALL + BROCHURE_ALL + TESTSERIES_ALL + EXAMS_ALL + AEPRANK_ALL + AEPRANK2_ALL + AEPRANK3_ALL + COURSES2_ALL + COURSES3_ALL
+PAGES = [HOME] + SERVICES + AEP_PAGES + CORE[1:] + MORE + CORP + ACADEMY + EVENTS + CASE_PAGES + KB_PAGES + GROWTH_PAGES + TOPIC_INDEX + INSIGHTS_PAGES + PAGES_CXO + PAGES_CAMPAIGN + PAGES_DEMO + PAGES_SME + PAGES_ENTDEMO + PAGES_LMS + QA_PAGES + PRESS_PAGES + EXPAND_PAGES + STACK_PAGES + INDUSTRY_ALL + PLAN_ALL + QUIZ_ALL + BRO_ALL + PROG_ALL + WEBINAR_ALL + LINKS_ALL + CATALOGUE_ALL + BATCHES_ALL + PRACTICE_ALL + LABS_ALL + MEETUP_ALL + PRACTICES_ALL + PRICING_ALL + BROCHURE_ALL + TESTSERIES_ALL + EXAMS_ALL + AEPRANK_ALL + AEPRANK2_ALL + AEPRANK3_ALL + COURSES2_ALL + COURSES3_ALL + PAY_ALL
 enhance_pages(PAGES)  # conversational entry points on existing hub pages (30 Nov 2026)
 PAGES = [q for q in PAGES if not (q['path'] == CXO_MAIN and q.get('course_name') != 'CXO Hive: Executive MarTech & AI Leadership Program')]
 
@@ -146,6 +147,7 @@ for _o in _load("overrides.json").get("items", []):
 for _q in PAGES:
     if _q["path"] in ("privacy-policy.html", "about-us.html", "contact-us.html", "faq.html", "training/corporate-training.html", "services/index.html") and not any("Who operates" in x[0] for x in _q["sections"]):
         _q["sections"] = list(_q["sections"]) + [("Who operates this website", f"<p>This website is operated by <strong>{LEGAL_NAME_HTML}</strong> (legal name). Email: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>. Phone: <a href=\"tel:{PHONE_E164}\">{PHONE_DISPLAY}</a>.</p>")]
+attach_payments(PAGES)
 BY_PATH = {p["path"]: p for p in PAGES}
 LEGAL_PATHS = {l["path"] for l in LEGAL}
 SOURCES_FILE = os.path.join(ROOT, "content", "news-sources.json")
