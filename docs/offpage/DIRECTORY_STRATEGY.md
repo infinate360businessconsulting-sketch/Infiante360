@@ -29,3 +29,6 @@ Original, useful pages attract references: the answers hub, test series, course 
 
 ## Measure honestly
 Google Search Console (links report, impressions for non-branded queries, indexed pages) and Bing Webmaster Tools. Rankings cannot be guaranteed, and "first on Google" is not a promise anyone can make. Report what is observed, per domain.
+
+## Third-party lists (for example the FutureGenApps "directory submission sites" list)
+Pasted lists go through `scripts/offpage_triage.py` into `data/offpage/unvetted_candidates.csv`. Nothing in that file may be submitted to. Names that match spam patterns are marked `rejected_pattern`; the rest stay `unvetted` until a person checks each one: editorial review, real audience, topical fit, no paid or reciprocal links, a working site, and a clean look in Search Console-style spam terms. Listed DA numbers are third-party figures and unverified. A vetted directory graduates to `directories.csv`. The list's own advice (no automation, no mass submission, avoid low-quality directories) is the policy here.
