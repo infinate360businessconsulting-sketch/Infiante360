@@ -945,6 +945,36 @@
      "page": "academy/courses/snowflake-data-engineer-interview-preparation-training.html"
     }
    ]
+  },
+  {
+   "category": "Marketing Automation Platforms",
+   "courses": [
+    {
+     "title": "Marketo Engage",
+     "status": "published",
+     "page": "academy/courses/marketo-engage-training.html"
+    }
+   ]
+  },
+  {
+   "category": "Applied AI Programs",
+   "courses": [
+    {
+     "title": "Voice and Conversational AI",
+     "status": "published",
+     "page": "academy/courses/voice-and-conversational-ai-training.html"
+    },
+    {
+     "title": "AI Engineering Bootcamp",
+     "status": "published",
+     "page": "academy/courses/ai-engineering-bootcamp-training.html"
+    },
+    {
+     "title": "MarTech and AI Flagship Program",
+     "status": "published",
+     "page": "academy/courses/martech-and-ai-flagship-program-training.html"
+    }
+   ]
   }
  ]
 }

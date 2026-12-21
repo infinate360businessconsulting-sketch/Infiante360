@@ -32,6 +32,10 @@ def _parse():
                     cur["src"] = (n, u)
             cats.append(cur)
             continue
+        meta = None
+        if " ## " in ln:
+            ln, meta = ln.rsplit(" ## ", 1)
+            meta = [x.strip() for x in meta.split("|")]
         main, _, src = ln.partition(" :: @")
         title, mods, ctx = [x.strip() for x in main.split(" :: ")]
         modules = []
@@ -39,7 +43,7 @@ def _parse():
             n, _, b = m.partition("=")
             modules.append((n.strip(), [x.strip() for x in b.split(";") if x.strip()]))
         s = tuple(src.split("|", 1)) if src else None
-        cur["courses"].append((title, modules, ctx, s))
+        cur["courses"].append((title, modules, ctx, s, meta))
     return cats
 
 
@@ -48,7 +52,7 @@ def _trim(s, n):
 
 
 def _page(cat, c, sibs):
-    title, modules, ctx, src = c
+    title, modules, ctx, src, meta = c
     slug = _slug(title)
     names = [m for m, _ in modules]
     t = f"{title} Course Outline: {names[0]} and {names[1]}"
@@ -67,7 +71,7 @@ def _page(cat, c, sibs):
         ("What you will learn", mods, "plain", "Curriculum"),
         ("Who it is for and prerequisites", "<ul class=\"checklist\">" + "".join(f"<li>{e(x)}</li>" for x in cat["pre"]) + "</ul>", "alt", "Audience"),
         ("Why it matters", f"<p>{e(ctx)}</p><p>Product names are trademarks of their owners; this outline does not imply endorsement or partnership.</p>", "plain", "Context"),
-        ("Course status", STATUS, "alt", "Status"),
+        ("Course status", (f"<p>Format stated by the academy owner: {e(meta[1])} weeks, {e(meta[2].lower())}, {e(meta[3].lower())}. Confirm before relying on it.</p>" if meta else "") + STATUS, "alt", "Status"),
         ("More in this area", f'<ul>{sib}</ul><p><a href="index.html">All Tech Academy courses</a> &middot; <a href="../catalogue.html">Course catalogue</a></p>', "plain", "Related"),
     ]
     s = src or cat["src"]
@@ -75,7 +79,7 @@ def _page(cat, c, sibs):
             (f"Do you promise a certification or job from {title}?", "No. The outline does not promise certification, placement or any outcome; ask about exam alignment when you request the syllabus.")]
     return dict(path=f"academy/courses/{slug}.html", nav=title, title=t, desc=desc, h1=f"{title} course outline", kicker=f"Academy · {cat['name']}",
                 keywords=[f"{title.lower()} course", f"{title.lower()} training", f"learn {title.lower()}", f"{title.lower()} course outline"], answer=answer,
-                schema="Course", course_name=title, course_workload="", teaches=[title] + names, date=DATE, og_image=OG, bands=True,
+                schema="Course", course_name=title, course_workload=(f"P{meta[1]}W" if meta else ""), teaches=[title] + names, date=DATE, og_image=OG, bands=True,
                 interest=IMAP.get(cat["name"], "other"), hero_cta=("Ask for the syllabus", "#enquire"), sections=sections, faqs=faqs,
                 sources=[s] if s else [], related=["academy/courses/index.html", "academy/catalogue.html", "academy/index.html"])
 
